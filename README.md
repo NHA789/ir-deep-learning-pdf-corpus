@@ -65,7 +65,19 @@ python3 -m venv .venv
 
 > The full crawl takes about **10 to 15 minutes**: the spider waits 3 seconds between downloads, which is arXiv's rule.
 
-> **The PDF files are not in this repository.** The 3 JSON files in `data/` already contain the full text of all 100 papers, so you can use them directly. To get the original PDFs, run the notebook (or the terminal command above): the spider downloads them from arXiv into a `pdfs/` folder on your computer.
+### Getting the 100 PDFs
+
+The PDF files are not in the code itself. The 3 JSON files in `data/` already contain the full text of all 100 papers, so you can use them directly. To get the PDFs, choose one way:
+
+| Way | How | Result |
+|---|---|---|
+| **Download the ZIP** (recommended) | [**pdfs.zip**](https://github.com/NHA789/ir-deep-learning-pdf-corpus/releases/download/v1.0/pdfs.zip) (273 MB) from the [v1.0 release](https://github.com/NHA789/ir-deep-learning-pdf-corpus/releases/tag/v1.0), then unzip it in the project folder | Exactly the same 100 PDFs as in the JSON |
+| **Run the crawl** | Run the notebook or the terminal command above | Downloads fresh from arXiv; results may differ slightly as arXiv adds new papers |
+
+```bash
+curl -L -o pdfs.zip https://github.com/NHA789/ir-deep-learning-pdf-corpus/releases/download/v1.0/pdfs.zip
+unzip pdfs.zip        # creates the pdfs/ folder
+```
 
 **3. Change the topic** (optional)
 ```bash
@@ -81,7 +93,7 @@ ir-deep-learning-pdf-corpus/
 ├── README.md                          ← you are here
 ├── deep_learning_pdf_scraper.ipynb    ← main notebook (Parts 0–7, lab style)
 ├── dl_spider.py                       ← the Scrapy spider (crawler code)
-├── pdfs/                              ← 100 PDF files (not on GitHub: created when you run the crawl)
+├── pdfs/                              ← 100 PDF files (download pdfs.zip from the Release, or run the crawl)
 └── data/
     ├── deep_learning_papers.json        ← MAIN CORPUS (metadata + full text)
     ├── deep_learning_papers.jsonl       ← same data, one document per line
@@ -214,7 +226,7 @@ A paper can have more than one category, so the counts add up to more than 100.
 | Figures, images, charts | No, captions only |
 | Layout (bold, fonts, columns) | No |
 
-> For a search engine this is fine: we search **words**, not pictures. The original PDF is saved in `pdfs/` when you run the crawl.
+> For a search engine this is fine: we search **words**, not pictures. The original PDFs are in `pdfs/` (from the Release ZIP or the crawl).
 
 ---
 
@@ -335,7 +347,7 @@ A paper can have more than one category, so the counts add up to more than 100.
 
 ## Copyright of the Papers
 
-The papers belong to their original authors, under each paper's own arXiv license. The PDF files are **not** shared in this repository; you download them yourself from arXiv by running the crawl. The text in the JSON files is included only for academic, non-commercial use in a university course project. Each record links back to the original paper on arXiv (`abs_url`).
+The papers belong to their original authors, under each paper's own arXiv license. The PDF files are shared in the v1.0 Release ZIP, and can also be downloaded from arXiv by running the crawl. The text in the JSON files is included only for academic, non-commercial use in a university course project. Each record links back to the original paper on arXiv (`abs_url`).
 
 ---
 

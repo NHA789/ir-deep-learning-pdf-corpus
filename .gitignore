@@ -13,5 +13,5 @@ __pycache__/
 pdfs_test/
 data/test.json
 
-# Downloaded PDFs (not shared: run the notebook to download them from arXiv)
+# Downloaded PDFs (shared as pdfs.zip in the v1.0 Release instead)
 pdfs/
