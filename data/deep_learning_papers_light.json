@@ -1,0 +1,2413 @@
+[
+  {
+    "doc_id": 1,
+    "id": "1810.07132v1",
+    "title": "Improving Data Quality through Deep Learning and Statistical Models",
+    "authors": [
+      "Wei Dai",
+      "Kenji Yoshigoe",
+      "William Parsley"
+    ],
+    "published": "2018-10-16T16:57:07Z",
+    "updated": "2018-10-16T16:57:07Z",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Traditional data quality control methods are based on users experience or previously established business rules, and this limits performance in addition to being a very time consuming process with lower than desirable accuracy. Utilizing deep learning, we can leverage computing resources and advanced techniques to overcome these challenges and provide greater value to users. In this paper, we, the authors, first review relevant works and discuss machine learning techniques, tools, and statistical quality models. Second, we offer a creative data quality framework based on deep learning and statistical model algorithm for identifying data quality. Third, we use data involving salary levels from an open dataset published by the state of Arkansas to demonstrate how to identify outlier data and how to improve data quality via deep learning. Finally, we discuss future work.",
+    "abs_url": "http://arxiv.org/abs/1810.07132v1",
+    "pdf_url": "https://arxiv.org/pdf/1810.07132v1",
+    "pdf_path": "pdfs/1810.07132v1.pdf",
+    "num_pages": 8,
+    "num_words": 3142
+  },
+  {
+    "doc_id": 2,
+    "id": "2306.08638v2",
+    "title": "Your Email Address Holds the Key: Understanding the Connection Between Email and Password Security with Deep Learning",
+    "authors": [
+      "Etienne Salimbeni",
+      "Nina Mainusch",
+      "Dario Pasquini"
+    ],
+    "published": "2023-06-14T17:10:56Z",
+    "updated": "2023-06-16T09:18:47Z",
+    "categories": [
+      "cs.CR"
+    ],
+    "abstract": "In this work, we investigate the effectiveness of deep-learning-based password guessing models for targeted attacks on human-chosen passwords. In recent years, service providers have increased the level of security of users'passwords. This is done by requiring more complex password generation patterns and by using computationally expensive hash functions. For the attackers this means a reduced number of available guessing attempts, which introduces the necessity to target their guess by exploiting a victim's publicly available information. In this work, we introduce a context-aware password guessing model that better capture attackers'behavior. We demonstrate that knowing a victim's email address is already critical in compromising the associated password and provide an in-depth analysis of the relationship between them. We also show the potential of such models to identify clusters of users based on their password generation behaviour, which can spot fake profiles and populations more vulnerable to context-aware guesses. The code is publicly available at https://github.com/spring-epfl/DCM_sp",
+    "abs_url": "http://arxiv.org/abs/2306.08638v2",
+    "pdf_url": "https://arxiv.org/pdf/2306.08638v2",
+    "pdf_path": "pdfs/2306.08638v2.pdf",
+    "num_pages": 11,
+    "num_words": 6299
+  },
+  {
+    "doc_id": 3,
+    "id": "2009.10282v1",
+    "title": "Design of Efficient Deep Learning models for Determining Road Surface Condition from Roadside Camera Images and Weather Data",
+    "authors": [
+      "Juan Carrillo",
+      "Mark Crowley",
+      "Guangyuan Pan",
+      "Liping Fu"
+    ],
+    "published": "2020-09-22T02:30:32Z",
+    "updated": "2020-09-22T02:30:32Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "eess.IV"
+    ],
+    "abstract": "Road maintenance during the Winter season is a safety critical and resource demanding operation. One of its key activities is determining road surface condition (RSC) in order to prioritize roads and allocate cleaning efforts such as plowing or salting. Two conventional approaches for determining RSC are: visual examination of roadside camera images by trained personnel and patrolling the roads to perform on-site inspections. However, with more than 500 cameras collecting images across Ontario, visual examination becomes a resource-intensive activity, difficult to scale especially during periods of snowstorms. This paper presents the results of a study focused on improving the efficiency of road maintenance operations. We use multiple Deep Learning models to automatically determine RSC from roadside camera images and weather variables, extending previous research where similar methods have been used to deal with the problem. The dataset we use was collected during the 2017-2018 Winter season from 40 stations connected to the Ontario Road Weather Information System (RWIS), it includes 14.000 labeled images and 70.000 weather measurements. We train and evaluate the performance of seven state-of-the-art models from the Computer Vision literature, including the recent DenseNet, NASNet, and MobileNet. Moreover, by following systematic ablation experiments we adapt previously published Deep Learning models and reduce their number of parameters to about ~1.3% compared to their original parameter count, and by integrating observations from weather variables the models are able to better ascertain RSC under poor visibility conditions.",
+    "abs_url": "http://arxiv.org/abs/2009.10282v1",
+    "pdf_url": "https://arxiv.org/pdf/2009.10282v1",
+    "pdf_path": "pdfs/2009.10282v1.pdf",
+    "num_pages": 18,
+    "num_words": 6229
+  },
+  {
+    "doc_id": 4,
+    "id": "2510.02717v1",
+    "title": "CST-AFNet: A dual attention-based deep learning framework for intrusion detection in IoT networks",
+    "authors": [
+      "Waqas Ishtiaq",
+      "Ashrafun Zannat",
+      "A. H. M. Shahariar Parvez",
+      "Md. Alamgir Hossain",
+      "Muntasir Hasan Kanchan",
+      "Muhammad Masud Tarek"
+    ],
+    "published": "2025-10-03T04:36:19Z",
+    "updated": "2025-10-03T04:36:19Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CR"
+    ],
+    "abstract": "The rapid expansion of the Internet of Things (IoT) has revolutionized modern industries by enabling smart automation and real time connectivity. However, this evolution has also introduced complex cybersecurity challenges due to the heterogeneous, resource constrained, and distributed nature of these environments. To address these challenges, this research presents CST AFNet, a novel dual attention based deep learning framework specifically designed for robust intrusion detection in IoT networks. The model integrates multi scale Convolutional Neural Networks (CNNs) for spatial feature extraction, Bidirectional Gated Recurrent Units (BiGRUs) for capturing temporal dependencies, and a dual attention mechanism, channel and temporal attention, to enhance focus on critical patterns in the data. The proposed method was trained and evaluated on the Edge IIoTset dataset, a comprehensive and realistic benchmark containing more than 2.2 million labeled instances spanning 15 attack types and benign traffic, collected from a seven layer industrial testbed. Our proposed model achieves outstanding accuracy for both 15 attack types and benign traffic. CST AFNet achieves 99.97 percent accuracy. Moreover, this model demonstrates exceptional performance with macro averaged precision, recall, and F1 score all above 99.3 percent. Experimental results show that CST AFNet achieves superior detection accuracy, significantly outperforming traditional deep learning models. The findings confirm that CST AFNet is a powerful and scalable solution for real time cyber threat detection in complex IoT and IIoT environments, paving the way for more secure, intelligent, and adaptive cyber physical systems.",
+    "abs_url": "http://arxiv.org/abs/2510.02717v1",
+    "pdf_url": "https://arxiv.org/pdf/2510.02717v1",
+    "pdf_path": "pdfs/2510.02717v1.pdf",
+    "num_pages": 9,
+    "num_words": 6820
+  },
+  {
+    "doc_id": 5,
+    "id": "2307.02694v5",
+    "title": "Loss Functions and Metrics in Deep Learning",
+    "authors": [
+      "Juan Terven",
+      "Diana M. Cordova-Esparza",
+      "Alfonso Ramirez-Pedraza",
+      "Edgar A. Chavez-Urbiola",
+      "Julio A. Romero-Gonzalez"
+    ],
+    "published": "2023-07-05T23:53:55Z",
+    "updated": "2025-04-14T00:48:47Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "This paper presents a comprehensive review of loss functions and performance metrics in deep learning, highlighting key developments and practical insights across diverse application areas. We begin by outlining fundamental considerations in classic tasks such as regression and classification, then extend our analysis to specialized domains like computer vision and natural language processing including retrieval-augmented generation. In each setting, we systematically examine how different loss functions and evaluation metrics can be paired to address task-specific challenges such as class imbalance, outliers, and sequence-level optimization. Key contributions of this work include: (1) a unified framework for understanding how losses and metrics align with different learning objectives, (2) an in-depth discussion of multi-loss setups that balance competing goals, and (3) new insights into specialized metrics used to evaluate modern applications like retrieval-augmented generation, where faithfulness and context relevance are pivotal. Along the way, we highlight best practices for selecting or combining losses and metrics based on empirical behaviors and domain constraints. Finally, we identify open problems and promising directions, including the automation of loss-function search and the development of robust, interpretable evaluation measures for increasingly complex deep learning tasks. Our review aims to equip researchers and practitioners with clearer guidance in designing effective training pipelines and reliable model assessments for a wide spectrum of real-world applications.",
+    "abs_url": "http://arxiv.org/abs/2307.02694v5",
+    "pdf_url": "https://arxiv.org/pdf/2307.02694v5",
+    "pdf_path": "pdfs/2307.02694v5.pdf",
+    "num_pages": 134,
+    "num_words": 71523
+  },
+  {
+    "doc_id": 6,
+    "id": "1801.00235v3",
+    "title": "Early detection of Crossfire attacks using deep learning",
+    "authors": [
+      "Saurabh Misra",
+      "Mengxuan Tan",
+      "Mostafa Rezazad",
+      "Matthias R. Brust",
+      "Ngai-Man Cheung"
+    ],
+    "published": "2017-12-31T04:29:21Z",
+    "updated": "2018-04-20T03:30:25Z",
+    "categories": [
+      "cs.CR"
+    ],
+    "abstract": "Crossfire attack is a recently proposed threat designed to disconnect whole geographical areas, such as cities or states, from the Internet. Orchestrated in multiple phases, the attack uses a massively distributed botnet to generate low-rate benign traffic aiming to congest selected network links, so-called target links. The adoption of benign traffic, while simultaneously targeting multiple network links, makes the detection of the Crossfire attack a serious challenge. In this paper, we propose a framework for early detection of Crossfire attack, i.e., detection in the warm-up period of the attack. We propose to monitor traffic at the potential decoy servers and discuss the advantages comparing with other monitoring approaches. Since the low-rate attack traffic is very difficult to distinguish from the background traffic, we investigate several deep learning methods to mine the spatiotemporal features for attack detection. We investigate Autoencoder, Convolutional Neural Network (CNN) and Long Short-Term Memory (LSTM) Network to detect the Crossfire attack during its warm-up period. We report encouraging experiment results.",
+    "abs_url": "http://arxiv.org/abs/1801.00235v3",
+    "pdf_url": "https://arxiv.org/pdf/1801.00235v3",
+    "pdf_path": "pdfs/1801.00235v3.pdf",
+    "num_pages": 5,
+    "num_words": 3717
+  },
+  {
+    "doc_id": 7,
+    "id": "2001.03350v2",
+    "title": "Two Applications of Deep Learning in the Physical Layer of Communication Systems",
+    "authors": [
+      "Emil Björnson",
+      "Pontus Giselsson"
+    ],
+    "published": "2020-01-10T08:52:34Z",
+    "updated": "2021-01-02T08:43:56Z",
+    "categories": [
+      "cs.IT",
+      "cs.LG"
+    ],
+    "abstract": "Deep learning has proved itself to be a powerful tool to develop data-driven signal processing algorithms for challenging engineering problems. By learning the key features and characteristics of the input signals, instead of requiring a human to first identify and model them, learned algorithms can beat many man-made algorithms. In particular, deep neural networks are capable of learning the complicated features in nature-made signals, such as photos and audio recordings, and use them for classification and decision making. The situation is rather different in communication systems, where the information signals are man-made, the propagation channels are relatively easy to model, and we know how to operate close to the Shannon capacity limits. Does this mean that there is no role for deep learning in the development of future communication systems?",
+    "abs_url": "http://arxiv.org/abs/2001.03350v2",
+    "pdf_url": "https://arxiv.org/pdf/2001.03350v2",
+    "pdf_path": "pdfs/2001.03350v2.pdf",
+    "num_pages": 12,
+    "num_words": 4861
+  },
+  {
+    "doc_id": 8,
+    "id": "2402.09146v6",
+    "title": "ResQuNNs: Towards Enabling Deep Learning in Quantum Convolution Neural Networks",
+    "authors": [
+      "Muhammad Kashif",
+      "Muhammad Shafique"
+    ],
+    "published": "2024-02-14T12:55:28Z",
+    "updated": "2025-07-07T06:34:42Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "quant-ph"
+    ],
+    "abstract": "In this paper, we present a novel framework for enhancing the performance of Quanvolutional Neural Networks (QuNNs) by introducing trainable quanvolutional layers and addressing the critical challenges associated with them. Traditional quanvolutional layers, although beneficial for feature extraction, have largely been static, offering limited adaptability. Unlike state-of-the-art, our research overcomes this limitation by enabling training within these layers, significantly increasing the flexibility and potential of QuNNs. However, the introduction of multiple trainable quanvolutional layers induces complexities in gradient-based optimization, primarily due to the difficulty in accessing gradients across these layers. To resolve this, we propose a novel architecture, Residual Quanvolutional Neural Networks (ResQuNNs), leveraging the concept of residual learning, which facilitates the flow of gradients by adding skip connections between layers. By inserting residual blocks between quanvolutional layers, we ensure enhanced gradient access throughout the network, leading to improved training performance. Moreover, we provide empirical evidence on the strategic placement of these residual blocks within QuNNs. Through extensive experimentation, we identify an efficient configuration of residual blocks, which enables gradients across all the layers in the network that eventually results in efficient training. Our findings suggest that the precise location of residual blocks plays a crucial role in maximizing the performance gains in QuNNs. Our results mark a substantial step forward in the evolution of quantum deep learning, offering new avenues for both theoretical development and practical quantum computing applications.",
+    "abs_url": "http://arxiv.org/abs/2402.09146v6",
+    "pdf_url": "https://arxiv.org/pdf/2402.09146v6",
+    "pdf_path": "pdfs/2402.09146v6.pdf",
+    "num_pages": 15,
+    "num_words": 8623
+  },
+  {
+    "doc_id": 9,
+    "id": "2507.05134v2",
+    "title": "Deep Learning to Automate Parameter Extraction and Model Fitting of Two-Dimensional Transistors",
+    "authors": [
+      "Robert K. A. Bennett",
+      "Jan-Lucas Uslu",
+      "Harmon F. Gault",
+      "Asir Intisar Khan",
+      "Lauren Hoang",
+      "Tara Peña",
+      "Kathryn Neilson",
+      "Young Suh Song",
+      "Zhepeng Zhang",
+      "Andrew J. Mannix",
+      "Eric Pop"
+    ],
+    "published": "2025-07-07T15:46:25Z",
+    "updated": "2026-09-05T17:13:55Z",
+    "categories": [
+      "cs.LG",
+      "cond-mat.mtrl-sci",
+      "physics.app-ph"
+    ],
+    "abstract": "We present a deep learning approach to extract physical parameters (e.g., mobility, Schottky contact barrier height, defect profiles) of two-dimensional (2D) transistors from electrical measurements, enabling automated parameter extraction and technology computer-aided design (TCAD) fitting. To facilitate this task, we implement a simple data augmentation and pre-training approach by training a secondary neural network to approximate a physics-based device simulator. This method enables high-quality fits after training the neural network on electrical data generated from physics-based simulations of ~500 devices, a factor >40$\\times$ fewer than other recent efforts. Consequently, fitting can be achieved by training on physically rigorous TCAD models, including complex geometry, self-consistent transport, and electrostatic effects, and is not limited to computationally inexpensive compact models. We apply our approach to reverse-engineer key parameters from experimental monolayer WS$_2$ transistors, achieving a median coefficient of determination ($R^2$) = 0.99 when fitting measured electrical data. We also demonstrate that this approach generalizes and scales well by reverse-engineering electrical data on high-electron-mobility transistors while fitting 35 parameters simultaneously. To facilitate future research on deep learning approaches for inverse transistor design, we have published our code and sample data sets online.",
+    "abs_url": "http://arxiv.org/abs/2507.05134v2",
+    "pdf_url": "https://arxiv.org/pdf/2507.05134v2",
+    "pdf_path": "pdfs/2507.05134v2.pdf",
+    "num_pages": 40,
+    "num_words": 16598
+  },
+  {
+    "doc_id": 10,
+    "id": "2211.16881v2",
+    "title": "Generalized Deep Learning-based Proximal Gradient Descent for MR Reconstruction",
+    "authors": [
+      "Guanxiong Luo",
+      "Mengmeng Kuang",
+      "Peng Cao"
+    ],
+    "published": "2022-11-30T10:31:06Z",
+    "updated": "2023-03-18T16:34:01Z",
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ],
+    "abstract": "The data consistency for the physical forward model is crucial in inverse problems, especially in MR imaging reconstruction. The standard way is to unroll an iterative algorithm into a neural network with a forward model embedded. The forward model always changes in clinical practice, so the learning component's entanglement with the forward model makes the reconstruction hard to generalize. The deep learning-based proximal gradient descent was proposed and use a network as regularization term that is independent of the forward model, which makes it more generalizable for different MR acquisition settings. This one-time pre-trained regularization is applied to different MR acquisition settings and was compared to conventional L1 regularization showing ~3 dB improvement in the peak signal-to-noise ratio. We also demonstrated the flexibility of the proposed method in choosing different undersampling patterns.",
+    "abs_url": "http://arxiv.org/abs/2211.16881v2",
+    "pdf_url": "https://arxiv.org/pdf/2211.16881v2",
+    "pdf_path": "pdfs/2211.16881v2.pdf",
+    "num_pages": 5,
+    "num_words": 2010
+  },
+  {
+    "doc_id": 11,
+    "id": "2310.16210v4",
+    "title": "Semantic Segmentation in Satellite Hyperspectral Imagery by Deep Learning",
+    "authors": [
+      "Jon Alvarez Justo",
+      "Alexandru Ghita",
+      "Daniel Kovac",
+      "Joseph L. Garrett",
+      "Mariana-Iuliana Georgescu",
+      "Jesus Gonzalez-Llorente",
+      "Radu Tudor Ionescu",
+      "Tor Arne Johansen"
+    ],
+    "published": "2023-10-24T21:57:59Z",
+    "updated": "2024-10-25T12:51:37Z",
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ],
+    "abstract": "Satellites are increasingly adopting on-board AI to optimize operations and increase autonomy through in-orbit inference. The use of Deep Learning (DL) models for segmentation in hyperspectral imagery offers advantages for remote sensing applications. In this work, we train and test 20 models for multi-class segmentation in hyperspectral imagery, selected for their potential in future space deployment. These models include 1D and 2D Convolutional Neural Networks (CNNs) and the latest vision transformers (ViTs). We propose a lightweight 1D-CNN model, 1D-Justo-LiuNet, which outperforms state-of-the-art models in the hypespectral domain. 1D-Justo-LiuNet exceeds the performance of 2D-CNN UNets and outperforms Apple's lightweight vision transformers designed for mobile inference. 1D-Justo-LiuNet achieves the highest accuracy (0.93) with the smallest model size (4,563 parameters) among all tested models, while maintaining fast inference. Unlike 2D-CNNs and ViTs, which encode both spectral and spatial information, 1D-Justo-LiuNet focuses solely on the rich spectral features in hyperspectral data, benefitting from the high-dimensional feature space. Our findings are validated across various satellite datasets, with the HYPSO-1 mission serving as the primary case study for sea, land, and cloud segmentation. We further confirm our conclusions through generalization tests on other hyperspectral missions, such as NASA's EO-1. Based on its superior performance and compact size, we conclude that 1D-Justo-LiuNet is highly suitable for in-orbit deployment, providing an effective solution for optimizing and automating satellite operations at edge.",
+    "abs_url": "http://arxiv.org/abs/2310.16210v4",
+    "pdf_url": "https://arxiv.org/pdf/2310.16210v4",
+    "pdf_path": "pdfs/2310.16210v4.pdf",
+    "num_pages": 22,
+    "num_words": 15196
+  },
+  {
+    "doc_id": 12,
+    "id": "1905.02544v1",
+    "title": "Ocular Diseases Diagnosis in Fundus Images using a Deep Learning: Approaches, tools and Performance evaluation",
+    "authors": [
+      "Yaroub Elloumi",
+      "Mohamed Akil",
+      "Henda Boudegga"
+    ],
+    "published": "2019-05-07T13:21:01Z",
+    "updated": "2019-05-07T13:21:01Z",
+    "categories": [
+      "eess.IV",
+      "cs.CV",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "abstract": "Ocular pathology detection from fundus images presents an important challenge on health care. In fact, each pathology has different severity stages that may be deduced by verifying the existence of specific lesions. Each lesion is characterized by morphological features. Moreover, several lesions of different pathologies have similar features. We note that patient may be affected simultaneously by several pathologies. Consequently, the ocular pathology detection presents a multi-class classification with a complex resolution principle. Several detection methods of ocular pathologies from fundus images have been proposed. The methods based on deep learning are distinguished by higher performance detection, due to their capability to configure the network with respect to the detection objective. This work proposes a survey of ocular pathology detection methods based on deep learning. First, we study the existing methods either for lesion segmentation or pathology classification. Afterwards, we extract the principle steps of processing and we analyze the proposed neural network structures. Subsequently, we identify the hardware and software environment required to employ the deep learning architecture. Thereafter, we investigate about the experimentation principles involved to evaluate the methods and the databases used either for training and testing phases. The detection performance ratios and execution times are also reported and discussed.",
+    "abs_url": "http://arxiv.org/abs/1905.02544v1",
+    "pdf_url": "https://arxiv.org/pdf/1905.02544v1",
+    "pdf_path": "pdfs/1905.02544v1.pdf",
+    "num_pages": 8,
+    "num_words": 4125
+  },
+  {
+    "doc_id": 13,
+    "id": "2603.18941v2",
+    "title": "Unified Taxonomy for Multivariate Time Series Anomaly Detection using Deep Learning",
+    "authors": [
+      "Bruna Alves",
+      "Armando J. Pinho",
+      "Sónia Gouveia"
+    ],
+    "published": "2026-03-19T14:17:28Z",
+    "updated": "2026-04-24T16:22:06Z",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "abstract": "The topic of Multivariate Time Series Anomaly Detection (MTSAD) has grown rapidly over the past years, with a steady rise in publications and Deep Learning (DL) models becoming the dominant paradigm. To address the lack of systematization in the field, this study introduces a novel and unified taxonomy with eleven dimensions over three parts (Input, Output and Model) for the categorization of DL-based MTSAD methods. The dimensions were established in a two-fold approach. First, they derived from a comprehensive analysis of methodological studies. Second, insights from review papers were incorporated. Furthermore, the proposed taxonomy was validated using an additional set of recent publications, providing a clear overview of methodological trends in MTSAD. Results reveal a convergence toward Transformer-based and reconstruction and prediction models, setting the foundation for emerging adaptive and generative trends. Building on and complementing existing surveys, this unified taxonomy is designed to accommodate future developments, allowing for new categories or dimensions to be added as the field progresses. This work thus consolidates fragmented knowledge in the field and provides a reference point for future research in MTSAD.",
+    "abs_url": "http://arxiv.org/abs/2603.18941v2",
+    "pdf_url": "https://arxiv.org/pdf/2603.18941v2",
+    "pdf_path": "pdfs/2603.18941v2.pdf",
+    "num_pages": 56,
+    "num_words": 21548
+  },
+  {
+    "doc_id": 14,
+    "id": "2306.13030v2",
+    "title": "Online Self-Supervised Deep Learning for Intrusion Detection Systems",
+    "authors": [
+      "Mert Nakıp",
+      "Erol Gelenbe"
+    ],
+    "published": "2023-06-22T16:46:35Z",
+    "updated": "2024-05-15T13:15:02Z",
+    "categories": [
+      "cs.CR",
+      "cs.LG",
+      "cs.NI"
+    ],
+    "abstract": "This paper proposes a novel Self-Supervised Intrusion Detection (SSID) framework, which enables a fully online Deep Learning (DL) based Intrusion Detection System (IDS) that requires no human intervention or prior off-line learning. The proposed framework analyzes and labels incoming traffic packets based only on the decisions of the IDS itself using an Auto-Associative Deep Random Neural Network, and on an online estimate of its statistically measured trustworthiness. The SSID framework enables IDS to adapt rapidly to time-varying characteristics of the network traffic, and eliminates the need for offline data collection. This approach avoids human errors in data labeling, and human labor and computational costs of model training and data collection. The approach is experimentally evaluated on public datasets and compared with well-known {machine learning and deep learning} models, showing that this SSID framework is very useful and advantageous as an accurate and online learning DL-based IDS for IoT systems.",
+    "abs_url": "http://arxiv.org/abs/2306.13030v2",
+    "pdf_url": "https://arxiv.org/pdf/2306.13030v2",
+    "pdf_path": "pdfs/2306.13030v2.pdf",
+    "num_pages": 16,
+    "num_words": 13826
+  },
+  {
+    "doc_id": 15,
+    "id": "2410.01990v3",
+    "title": "Deep Learning Alternatives of the Kolmogorov Superposition Theorem",
+    "authors": [
+      "Leonardo Ferreira Guilhoto",
+      "Paris Perdikaris"
+    ],
+    "published": "2024-10-02T19:53:14Z",
+    "updated": "2026-05-14T18:26:20Z",
+    "categories": [
+      "cs.LG",
+      "cs.CE"
+    ],
+    "abstract": "This paper explores alternative formulations of the Kolmogorov Superposition Theorem (KST) as a foundation for neural network design. The original KST formulation, while mathematically elegant, presents practical challenges due to its limited insight into the structure of inner and outer functions and the large number of unknown variables it introduces. Kolmogorov-Arnold Networks (KANs) leverage KST for function approximation, but they have faced scrutiny due to mixed results compared to traditional multilayer perceptrons (MLPs) and practical limitations imposed by the original KST formulation. To address these issues, we introduce ActNet, a scalable deep learning model that builds on the KST and overcomes many of the drawbacks of Kolmogorov's original formulation. We evaluate ActNet in the context of Physics-Informed Neural Networks (PINNs), a framework well-suited for leveraging KST's strengths in low-dimensional function approximation, particularly for simulating partial differential equations (PDEs). In this challenging setting, where models must learn latent functions without direct measurements, ActNet consistently outperforms KANs across multiple benchmarks and is competitive against the current best MLP-based approaches. These results present ActNet as a promising new direction for KST-based deep learning applications, particularly in scientific computing and PDE simulation tasks.",
+    "abs_url": "http://arxiv.org/abs/2410.01990v3",
+    "pdf_url": "https://arxiv.org/pdf/2410.01990v3",
+    "pdf_path": "pdfs/2410.01990v3.pdf",
+    "num_pages": 29,
+    "num_words": 13170
+  },
+  {
+    "doc_id": 16,
+    "id": "2305.03963v2",
+    "title": "Beyond the Model: Data Pre-processing Attack to Deep Learning Models in Android Apps",
+    "authors": [
+      "Ye Sang",
+      "Yujin Huang",
+      "Shuo Huang",
+      "Helei Cui"
+    ],
+    "published": "2023-05-06T07:35:39Z",
+    "updated": "2023-05-11T10:20:33Z",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "The increasing popularity of deep learning (DL) models and the advantages of computing, including low latency and bandwidth savings on smartphones, have led to the emergence of intelligent mobile applications, also known as DL apps, in recent years. However, this technological development has also given rise to several security concerns, including adversarial examples, model stealing, and data poisoning issues. Existing works on attacks and countermeasures for on-device DL models have primarily focused on the models themselves. However, scant attention has been paid to the impact of data processing disturbance on the model inference. This knowledge disparity highlights the need for additional research to fully comprehend and address security issues related to data processing for on-device models. In this paper, we introduce a data processing-based attacks against real-world DL apps. In particular, our attack could influence the performance and latency of the model without affecting the operation of a DL app. To demonstrate the effectiveness of our attack, we carry out an empirical study on 517 real-world DL apps collected from Google Play. Among 320 apps utilizing MLkit, we find that 81.56\\% of them can be successfully attacked. The results emphasize the importance of DL app developers being aware of and taking actions to secure on-device models from the perspective of data processing.",
+    "abs_url": "http://arxiv.org/abs/2305.03963v2",
+    "pdf_url": "https://arxiv.org/pdf/2305.03963v2",
+    "pdf_path": "pdfs/2305.03963v2.pdf",
+    "num_pages": 10,
+    "num_words": 7259
+  },
+  {
+    "doc_id": 17,
+    "id": "2501.11836v1",
+    "title": "Data-driven Detection and Evaluation of Damages in Concrete Structures: Using Deep Learning and Computer Vision",
+    "authors": [
+      "Saeid Ataei",
+      "Saeed Adibnazari",
+      "Seyyed Taghi Ataei"
+    ],
+    "published": "2025-01-21T02:44:05Z",
+    "updated": "2025-01-21T02:44:05Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Structural integrity is vital for maintaining the safety and longevity of concrete infrastructures such as bridges, tunnels, and walls. Traditional methods for detecting damages like cracks and spalls are labor-intensive, time-consuming, and prone to human error. To address these challenges, this study explores advanced data-driven techniques using deep learning for automated damage detection and analysis. Two state-of-the-art instance segmentation models, YOLO-v7 instance segmentation and Mask R-CNN, were evaluated using a dataset comprising 400 images, augmented to 10,995 images through geometric and color-based transformations to enhance robustness. The models were trained and validated using a dataset split into 90% training set, validation and test set 10%. Performance metrics such as precision, recall, mean average precision (mAP@0.5), and frames per second (FPS) were used for evaluation. YOLO-v7 achieved a superior mAP@0.5 of 96.1% and processed 40 FPS, outperforming Mask R-CNN, which achieved a mAP@0.5 of 92.1% with a slower processing speed of 18 FPS. The findings recommend YOLO-v7 instance segmentation model for real-time, high-speed structural health monitoring, while Mask R-CNN is better suited for detailed offline assessments. This study demonstrates the potential of deep learning to revolutionize infrastructure maintenance, offering a scalable and efficient solution for automated damage detection.",
+    "abs_url": "http://arxiv.org/abs/2501.11836v1",
+    "pdf_url": "https://arxiv.org/pdf/2501.11836v1",
+    "pdf_path": "pdfs/2501.11836v1.pdf",
+    "num_pages": 17,
+    "num_words": 5017
+  },
+  {
+    "doc_id": 18,
+    "id": "2004.01613v2",
+    "title": "Deep Learning for Image Search and Retrieval in Large Remote Sensing Archives",
+    "authors": [
+      "Gencer Sumbul",
+      "Jian Kang",
+      "Begüm Demir"
+    ],
+    "published": "2020-04-03T15:03:41Z",
+    "updated": "2020-07-03T08:52:07Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This chapter presents recent advances in content based image search and retrieval (CBIR) systems in remote sensing (RS) for fast and accurate information discovery from massive data archives. Initially, we analyze the limitations of the traditional CBIR systems that rely on the hand-crafted RS image descriptors. Then, we focus our attention on the advances in RS CBIR systems for which deep learning (DL) models are at the forefront. In particular, we present the theoretical properties of the most recent DL based CBIR systems for the characterization of the complex semantic content of RS images. After discussing their strengths and limitations, we present the deep hashing based CBIR systems that have high time-efficient search capability within huge data archives. Finally, the most promising research directions in RS CBIR are discussed.",
+    "abs_url": "http://arxiv.org/abs/2004.01613v2",
+    "pdf_url": "https://arxiv.org/pdf/2004.01613v2",
+    "pdf_path": "pdfs/2004.01613v2.pdf",
+    "num_pages": 10,
+    "num_words": 6049
+  },
+  {
+    "doc_id": 19,
+    "id": "1903.12253v4",
+    "title": "Baryon density extraction and isotropy analysis of Cosmic Microwave Background using Deep Learning",
+    "authors": [
+      "Amit Mishra",
+      "Pranath Reddy",
+      "Rahul Nigam"
+    ],
+    "published": "2019-03-28T20:35:35Z",
+    "updated": "2020-08-08T17:22:45Z",
+    "categories": [
+      "astro-ph.CO"
+    ],
+    "abstract": "The discovery of cosmic microwave background (CMB) was a paradigm shift in the study and fundamental understanding of the early universe and also the Big Bang phenomenon. Cosmic microwave background is one of the richest and intriguing sources of information available to cosmologists and one parameter of special interest is baryon density of the universe. Baryon density can be primarily estimated by analyzing CMB data or through the study of big bang nucleosynthesis(BBN). Hence, it is necessary that both of the results found though the two methods are in agreement with each other. Although there are some well established statistical methods for the analysis of CMB to estimate baryon density, here we explore the use of deep learning in this respect. We correlate the baryon density obtained from the power spectrum of simulated CMB temperature maps with the corresponding map image and form the dataset for training the neural network model. We analyze the accuracy with which the model is able to predict the results from a relatively abstract dataset considering the fact that CMB is a Gaussian random field. CMB is anisotropic due to temperature fluctuations at small scales but on a larger scale CMB is considered isotropic, here we analyze the isotropy of CMB by training the model with CMB maps centered at different galactic coordinates and compare the predictions of neural network models.",
+    "abs_url": "http://arxiv.org/abs/1903.12253v4",
+    "pdf_url": "https://arxiv.org/pdf/1903.12253v4",
+    "pdf_path": "pdfs/1903.12253v4.pdf",
+    "num_pages": 7,
+    "num_words": 3610
+  },
+  {
+    "doc_id": 20,
+    "id": "2001.03612v1",
+    "title": "A Deep Learning Approach Towards Prediction of Faults in Wind Turbines",
+    "authors": [
+      "Joyjit Chatterjee",
+      "Nina Dethlefs"
+    ],
+    "published": "2019-12-12T00:15:33Z",
+    "updated": "2019-12-12T00:15:33Z",
+    "categories": [
+      "cs.LG",
+      "eess.SP"
+    ],
+    "abstract": "With the rising costs of conventional sources of energy, the world is moving towards sustainable energy sources including wind energy. Wind turbines consist of several electrical and mechanical components and experience an enormous amount of irregular loads, making their operational behaviour at times inconsistent. Operations and Maintenance (O&M) is a key factor in monitoring such inconsistent behaviour of the turbines in order to predict and prevent any incipient faults which may occur in the near future. Machine learning has been applied to the domain of wind energy over the last decade for analysing, diagnosing and predicting wind turbine faults. In particular, we follow the idea of modelling a turbine's performance as a power curve where any power outputs that fall off the curve can be seen as performance errors. Existing work using this idea has used data from a turbine's Supervisory Control & Acquisition (SCADA) system to filter and analyse fault & alarm data using regression techniques. In contrast to previous work, we explore how deep learning can be applied to fault prediction from open access meteorological data only.",
+    "abs_url": "http://arxiv.org/abs/2001.03612v1",
+    "pdf_url": "https://arxiv.org/pdf/2001.03612v1",
+    "pdf_path": "pdfs/2001.03612v1.pdf",
+    "num_pages": 3,
+    "num_words": 1092
+  },
+  {
+    "doc_id": 21,
+    "id": "2106.14708v1",
+    "title": "Weighted multi-level deep learning analysis and framework for processing breast cancer WSIs",
+    "authors": [
+      "Peter Bokor",
+      "Lukas Hudec",
+      "Ondrej Fabian",
+      "Wanda Benesova"
+    ],
+    "published": "2021-06-28T13:38:11Z",
+    "updated": "2021-06-28T13:38:11Z",
+    "categories": [
+      "eess.IV",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Prevention and early diagnosis of breast cancer (BC) is an essential prerequisite for the selection of proper treatment. The substantial pressure due to the increase of demand for faster and more precise diagnostic results drives for automatic solutions. In the past decade, deep learning techniques have demonstrated their power over several domains, and Computer-Aided (CAD) diagnostic became one of them. However, when it comes to the analysis of Whole Slide Images (WSI), most of the existing works compute predictions from levels independently. This is, however, in contrast to the histopathologist expert approach who requires to see a global architecture of tissue structures important in BC classification. We present a deep learning-based solution and framework for processing WSI based on a novel approach utilizing the advantages of image levels. We apply the weighing of information extracted from several levels into the final classification of the malignancy. Our results demonstrate the profitability of global information with an increase of accuracy from 72.2% to 84.8%.",
+    "abs_url": "http://arxiv.org/abs/2106.14708v1",
+    "pdf_url": "https://arxiv.org/pdf/2106.14708v1",
+    "pdf_path": "pdfs/2106.14708v1.pdf",
+    "num_pages": 9,
+    "num_words": 7800
+  },
+  {
+    "doc_id": 22,
+    "id": "1706.09557v1",
+    "title": "Machine listening intelligence",
+    "authors": [
+      "C. E. Cella"
+    ],
+    "published": "2017-06-29T02:52:25Z",
+    "updated": "2017-06-29T02:52:25Z",
+    "categories": [
+      "cs.SD",
+      "cs.LG"
+    ],
+    "abstract": "This manifesto paper will introduce machine listening intelligence, an integrated research framework for acoustic and musical signals modelling, based on signal processing, deep learning and computational musicology.",
+    "abs_url": "http://arxiv.org/abs/1706.09557v1",
+    "pdf_url": "https://arxiv.org/pdf/1706.09557v1",
+    "pdf_path": "pdfs/1706.09557v1.pdf",
+    "num_pages": 6,
+    "num_words": 2629
+  },
+  {
+    "doc_id": 23,
+    "id": "2604.11507v2",
+    "title": "Deep Learning for Sequential Decision Making under Uncertainty: Foundations, Frameworks, and Frontiers",
+    "authors": [
+      "I. Esra Buyuktahtakin"
+    ],
+    "published": "2026-04-13T14:11:06Z",
+    "updated": "2026-09-15T18:36:54Z",
+    "categories": [
+      "math.OC",
+      "cs.AI",
+      "cs.LG",
+      "eess.SY",
+      "stat.ML"
+    ],
+    "abstract": "Artificial intelligence (AI) is moving increasingly beyond prediction to support decisions in complex, uncertain, and dynamic environments. This shift creates a natural intersection with operations research and management science (OR/MS), which has long provided methodological foundations for sequential decision making under uncertainty. At the same time, deep learning advances, including feedforward neural networks, recurrent architectures, transformers, large language models (LLMs), and deep reinforcement learning, have expanded data-driven modeling for large-scale decisions. This tutorial presents an OR/MS-centered perspective on deep learning for sequential decision making under uncertainty, bridging neural architectures and OR/MS approaches to decision making. Its premise: deep learning complements optimization rather than replacing it. Deep learning brings adaptability and scalable approximation, whereas OR/MS provides the mathematical rigor to represent constraints, recourse, uncertainty, and decision quality. The tutorial reviews key decision making foundations, connects them to the major neural architectures in modern AI, and organizes the field around three central themes: predict-then-optimize and decision-aware learning, learning-based decision generation under constraints for continuous and discrete problems with temporal coupling, and deep reinforcement learning for sequential and combinatorial decision making. Impact spans supply chains, service systems, healthcare and epidemic response, agriculture, energy, environmental sustainability, and autonomous operations. This tutorial frames these developments as part of a shift from predictive AI toward decision-capable AI, highlighting OR/MS's role in shaping the next generation of integrated learning--optimization systems.",
+    "abs_url": "http://arxiv.org/abs/2604.11507v2",
+    "pdf_url": "https://arxiv.org/pdf/2604.11507v2",
+    "pdf_path": "pdfs/2604.11507v2.pdf",
+    "num_pages": 50,
+    "num_words": 16520
+  },
+  {
+    "doc_id": 24,
+    "id": "2303.08273v1",
+    "title": "Towards a Deep Learning Pain-Level Detection Deployment at UAE for Patient-Centric-Pain Management and Diagnosis Support: Framework and Performance Evaluation",
+    "authors": [
+      "Leila Ismail",
+      "Muhammad Danish Waseem"
+    ],
+    "published": "2023-03-14T23:29:20Z",
+    "updated": "2023-03-14T23:29:20Z",
+    "categories": [
+      "cs.HC",
+      "cs.CV",
+      "cs.LG",
+      "q-bio.QM"
+    ],
+    "abstract": "The outbreak of the COVID-19 pandemic revealed the criticality of timely intervention in a situation exacerbated by a shortage in medical staff and equipment. Pain-level screening is the initial step toward identifying the severity of patient conditions. Automatic recognition of state and feelings help in identifying patient symptoms to take immediate adequate action and providing a patient-centric medical plan tailored to a patient's state. In this paper, we propose a framework for pain-level detection for deployment in the United Arab Emirates and assess its performance using the most used approaches in the literature. Our results show that a deployment of a pain-level deep learning detection framework is promising in identifying the pain level accurately.",
+    "abs_url": "http://arxiv.org/abs/2303.08273v1",
+    "pdf_url": "https://arxiv.org/pdf/2303.08273v1",
+    "pdf_path": "pdfs/2303.08273v1.pdf",
+    "num_pages": 9,
+    "num_words": 4817
+  },
+  {
+    "doc_id": 25,
+    "id": "1802.08200v1",
+    "title": "Multiparametric Deep Learning Tissue Signatures for a Radiological Biomarker of Breast Cancer: Preliminary Results",
+    "authors": [
+      "Vishwa S. Parekh",
+      "Katarzyna J. Macura",
+      "Susan Harvey",
+      "Ihab Kamel",
+      "Riham EI-Khouli",
+      "David A. Bluemke",
+      "Michael A. Jacobs"
+    ],
+    "published": "2018-02-10T02:51:59Z",
+    "updated": "2018-02-10T02:51:59Z",
+    "categories": [
+      "physics.med-ph",
+      "cs.AI",
+      "cs.CV",
+      "q-bio.QM"
+    ],
+    "abstract": "A new paradigm is beginning to emerge in Radiology with the advent of increased computational capabilities and algorithms. This has led to the ability of real time learning by computer systems of different lesion types to help the radiologist in defining disease. For example, using a deep learning network, we developed and tested a multiparametric deep learning (MPDL) network for segmentation and classification using multiparametric magnetic resonance imaging (mpMRI) radiological images. The MPDL network was constructed from stacked sparse autoencoders with inputs from mpMRI. Evaluation of MPDL consisted of cross-validation, sensitivity, and specificity. Dice similarity between MPDL and post-DCE lesions were evaluated. We demonstrate high sensitivity and specificity for differentiation of malignant from benign lesions of 90% and 85% respectively with an AUC of 0.93. The Integrated MPDL method accurately segmented and classified different breast tissue from multiparametric breast MRI using deep leaning tissue signatures.",
+    "abs_url": "http://arxiv.org/abs/1802.08200v1",
+    "pdf_url": "https://arxiv.org/pdf/1802.08200v1",
+    "pdf_path": "pdfs/1802.08200v1.pdf",
+    "num_pages": 23,
+    "num_words": 5942
+  },
+  {
+    "doc_id": 26,
+    "id": "2008.13146v1",
+    "title": "Deep Learning Techniques for Geospatial Data Analysis",
+    "authors": [
+      "Arvind W. Kiwelekar",
+      "Geetanjali S. Mahamunkar",
+      "Laxman D. Netak",
+      "Valmik B Nikam"
+    ],
+    "published": "2020-08-30T11:51:10Z",
+    "updated": "2020-08-30T11:51:10Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "Consumer electronic devices such as mobile handsets, goods tagged with RFID labels, location and position sensors are continuously generating a vast amount of location enriched data called geospatial data. Conventionally such geospatial data is used for military applications. In recent times, many useful civilian applications have been designed and deployed around such geospatial data. For example, a recommendation system to suggest restaurants or places of attraction to a tourist visiting a particular locality. At the same time, civic bodies are harnessing geospatial data generated through remote sensing devices to provide better services to citizens such as traffic monitoring, pothole identification, and weather reporting. Typically such applications are leveraged upon non-hierarchical machine learning techniques such as Naive-Bayes Classifiers, Support Vector Machines, and decision trees. Recent advances in the field of deep-learning showed that Neural Network-based techniques outperform conventional techniques and provide effective solutions for many geospatial data analysis tasks such as object recognition, image classification, and scene understanding. The chapter presents a survey on the current state of the applications of deep learning techniques for analyzing geospatial data. The chapter is organized as below: (i) A brief overview of deep learning algorithms. (ii)Geospatial Analysis: a Data Science Perspective (iii) Deep-learning techniques for Remote Sensing data analytics tasks (iv) Deep-learning techniques for GPS data analytics(iv) Deep-learning techniques for RFID data analytics.",
+    "abs_url": "http://arxiv.org/abs/2008.13146v1",
+    "pdf_url": "https://arxiv.org/pdf/2008.13146v1",
+    "pdf_path": "pdfs/2008.13146v1.pdf",
+    "num_pages": 20,
+    "num_words": 7341
+  },
+  {
+    "doc_id": 27,
+    "id": "2408.07155v1",
+    "title": "Integration of Genetic Algorithms and Deep Learning for the Generation and Bioactivity Prediction of Novel Tyrosine Kinase Inhibitors",
+    "authors": [
+      "Ricardo Romero"
+    ],
+    "published": "2024-08-13T18:50:47Z",
+    "updated": "2024-08-13T18:50:47Z",
+    "categories": [
+      "q-bio.BM",
+      "cs.LG"
+    ],
+    "abstract": "The intersection of artificial intelligence and bioinformatics has enabled significant advancements in drug discovery, particularly through the application of machine learning models. In this study, we present a combined approach using genetic algorithms and deep learning models to address two critical aspects of drug discovery: the generation of novel tyrosine kinase inhibitors and the prediction of their bioactivity. The generative model leverages genetic algorithms to create new small molecules with optimized ADMET (absorption, distribution, metabolism, excretion, and toxicity) and drug-likeness properties. Concurrently, a deep learning model is employed to predict the bioactivity of these generated molecules against tyrosine kinases, a key enzyme family involved in various cellular processes and cancer progression. By integrating these advanced computational methods, we demonstrate a powerful framework for accelerating the generation and identification of potential tyrosine kinase inhibitors, contributing to more efficient and effective early-stage drug discovery processes.",
+    "abs_url": "http://arxiv.org/abs/2408.07155v1",
+    "pdf_url": "https://arxiv.org/pdf/2408.07155v1",
+    "pdf_path": "pdfs/2408.07155v1.pdf",
+    "num_pages": 5,
+    "num_words": 3164
+  },
+  {
+    "doc_id": 28,
+    "id": "2303.12095v2",
+    "title": "Interpretable histopathology-based prediction of disease relevant features in Inflammatory Bowel Disease biopsies using weakly-supervised deep learning",
+    "authors": [
+      "Ricardo Mokhtari",
+      "Azam Hamidinekoo",
+      "Daniel Sutton",
+      "Arthur Lewis",
+      "Bastian Angermann",
+      "Ulf Gehrmann",
+      "Pal Lundin",
+      "Hibret Adissu",
+      "Junmei Cairns",
+      "Jessica Neisen",
+      "Emon Khan",
+      "Daniel Marks",
+      "Nia Khachapuridze",
+      "Talha Qaiser",
+      "Nikolay Burlutskiy"
+    ],
+    "published": "2023-03-20T15:59:29Z",
+    "updated": "2023-05-16T14:56:06Z",
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ],
+    "abstract": "Crohn's Disease (CD) and Ulcerative Colitis (UC) are the two main Inflammatory Bowel Disease (IBD) types. We developed deep learning models to identify histological disease features for both CD and UC using only endoscopic labels. We explored fine-tuning and end-to-end training of two state-of-the-art self-supervised models for predicting three different endoscopic categories (i) CD vs UC (AUC=0.87), (ii) normal vs lesional (AUC=0.81), (iii) low vs high disease severity score (AUC=0.80). We produced visual attention maps to interpret what the models learned and validated them with the support of a pathologist, where we observed a strong association between the models' predictions and histopathological inflammatory features of the disease. Additionally, we identified several cases where the model incorrectly predicted normal samples as lesional but were correct on the microscopic level when reviewed by the pathologist. This tendency of histological presentation to be more severe than endoscopic presentation was previously published in the literature. In parallel, we utilised a model trained on the Colon Nuclei Identification and Counting (CoNIC) dataset to predict and explore 6 cell populations. We observed correlation between areas enriched with the predicted immune cells in biopsies and the pathologist's feedback on the attention maps. Finally, we identified several cell level features indicative of disease severity in CD and UC. These models can enhance our understanding about the pathology behind IBD and can shape our strategies for patient stratification in clinical trials.",
+    "abs_url": "http://arxiv.org/abs/2303.12095v2",
+    "pdf_url": "https://arxiv.org/pdf/2303.12095v2",
+    "pdf_path": "pdfs/2303.12095v2.pdf",
+    "num_pages": 17,
+    "num_words": 5293
+  },
+  {
+    "doc_id": 29,
+    "id": "2509.20913v1",
+    "title": "Deep Learning for Crime Forecasting: The Role of Mobility at Fine-grained Spatiotemporal Scales",
+    "authors": [
+      "Ariadna Albors Zumel",
+      "Michele Tizzoni",
+      "Gian Maria Campedelli"
+    ],
+    "published": "2025-09-25T08:58:56Z",
+    "updated": "2025-09-25T08:58:56Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Objectives: To develop a deep learning framework to evaluate if and how incorporating micro-level mobility features, alongside historical crime and sociodemographic data, enhances predictive performance in crime forecasting at fine-grained spatial and temporal resolutions. Methods: We advance the literature on computational methods and crime forecasting by focusing on four U.S. cities (i.e., Baltimore, Chicago, Los Angeles, and Philadelphia). We employ crime incident data obtained from each city's police department, combined with sociodemographic data from the American Community Survey and human mobility data from Advan, collected from 2019 to 2023. This data is aggregated into grids with equally sized cells of 0.077 sq. miles (0.2 sq. kms) and used to train our deep learning forecasting model, a Convolutional Long Short-Term Memory (ConvLSTM) network, which predicts crime occurrences 12 hours ahead using 14-day and 2-day input sequences. We also compare its performance against three baseline models: logistic regression, random forest, and standard LSTM. Results: Incorporating mobility features improves predictive performance, especially when using shorter input sequences. Noteworthy, however, the best results are obtained when both mobility and sociodemographic features are used together, with our deep learning model achieving the highest recall, precision, and F1 score in all four cities, outperforming alternative methods. With this configuration, longer input sequences enhance predictions for violent crimes, while shorter sequences are more effective for property crimes. Conclusion: These findings underscore the importance of integrating diverse data sources for spatiotemporal crime forecasting, mobility included. They also highlight the advantages (and limits) of deep learning when dealing with fine-grained spatial and temporal scales.",
+    "abs_url": "http://arxiv.org/abs/2509.20913v1",
+    "pdf_url": "https://arxiv.org/pdf/2509.20913v1",
+    "pdf_path": "pdfs/2509.20913v1.pdf",
+    "num_pages": 64,
+    "num_words": 16527
+  },
+  {
+    "doc_id": 30,
+    "id": "2411.02466v1",
+    "title": "Weakly supervised deep learning model with size constraint for prostate cancer detection in multiparametric MRI and generalization to unseen domains",
+    "authors": [
+      "Robin Trombetta",
+      "Olivier Rouvière",
+      "Carole Lartizien"
+    ],
+    "published": "2024-11-04T12:24:33Z",
+    "updated": "2024-11-04T12:24:33Z",
+    "categories": [
+      "eess.IV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Fully supervised deep models have shown promising performance for many medical segmentation tasks. Still, the deployment of these tools in clinics is limited by the very timeconsuming collection of manually expert-annotated data. Moreover, most of the state-ofthe-art models have been trained and validated on moderately homogeneous datasets. It is known that deep learning methods are often greatly degraded by domain or label shifts and are yet to be built in such a way as to be robust to unseen data or label distributions. In the clinical setting, this problematic is particularly relevant as the deployment institutions may have different scanners or acquisition protocols than those from which the data has been collected to train the model. In this work, we propose to address these two challenges on the detection of clinically significant prostate cancer (csPCa) from bi-parametric MRI. We evaluate the method proposed by (Kervadec et al., 2018), which introduces a size constaint loss to produce fine semantic cancer lesions segmentations from weak circle scribbles annotations. Performance of the model is based on two public (PI-CAI and Prostate158) and one private databases. First, we show that the model achieves on-par performance with strong fully supervised baseline models, both on in-distribution validation data and unseen test images. Second, we observe a performance decrease for both fully supervised and weakly supervised models when tested on unseen data domains. This confirms the crucial need for efficient domain adaptation methods if deep learning models are aimed to be deployed in a clinical environment. Finally, we show that ensemble predictions from multiple trainings increase generalization performance.",
+    "abs_url": "http://arxiv.org/abs/2411.02466v1",
+    "pdf_url": "https://arxiv.org/pdf/2411.02466v1",
+    "pdf_path": "pdfs/2411.02466v1.pdf",
+    "num_pages": 22,
+    "num_words": 7490
+  },
+  {
+    "doc_id": 31,
+    "id": "2004.03722v1",
+    "title": "Challenges in Vessel Behavior and Anomaly Detection: From Classical Machine Learning to Deep Learning",
+    "authors": [
+      "Lucas May Petry",
+      "Amilcar Soares",
+      "Vania Bogorny",
+      "Bruno Brandoli",
+      "Stan Matwin"
+    ],
+    "published": "2020-04-07T21:25:12Z",
+    "updated": "2020-04-07T21:25:12Z",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "The global expansion of maritime activities and the development of the Automatic Identification System (AIS) have driven the advances in maritime monitoring systems in the last decade. Monitoring vessel behavior is fundamental to safeguard maritime operations, protecting other vessels sailing the ocean and the marine fauna and flora. Given the enormous volume of vessel data continually being generated, real-time analysis of vessel behaviors is only possible because of decision support systems provided with event and anomaly detection methods. However, current works on vessel event detection are ad-hoc methods able to handle only a single or a few predefined types of vessel behavior. Most of the existing approaches do not learn from the data and require the definition of queries and rules for describing each behavior. In this paper, we discuss challenges and opportunities in classical machine learning and deep learning for vessel event and anomaly detection. We hope to motivate the research of novel methods and tools, since addressing these challenges is an essential step towards actual intelligent maritime monitoring systems.",
+    "abs_url": "http://arxiv.org/abs/2004.03722v1",
+    "pdf_url": "https://arxiv.org/pdf/2004.03722v1",
+    "pdf_path": "pdfs/2004.03722v1.pdf",
+    "num_pages": 14,
+    "num_words": 8765
+  },
+  {
+    "doc_id": 32,
+    "id": "2605.08529v1",
+    "title": "The Propagation Field: A Geometric Substrate Theory of Deep Learning",
+    "authors": [
+      "Xingrui Gu"
+    ],
+    "published": "2026-05-08T22:26:50Z",
+    "updated": "2026-05-08T22:26:50Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Modern deep learning treats neural networks primarily as endpoint functions from inputs to outputs. Inspired by the shift from force to geometry in physics, we ask whether a network should instead be understood through the geometry of its internal propagation. We define a neural propagation field as the collection of hidden-state trajectories and local Jacobian operators across depth. Endpoint losses constrain only the boundary behavior of this field, leaving its interior geometry underdetermined. We show that endpoint-equivalent models can differ by orders of magnitude in trajectory and Jacobian structure, and introduce observable field metrics such as path sensitivity, solver consistency, and trajectory/Jacobian retention. In controlled teacher-flow and PDE systems, endpoint fitting fails to recover the underlying propagation law. In real multi-path tasks, field-aware objectives improve unseen-path generalization, OOD robustness, and calibration when aligned with the observation structure, but can collapse when over-constrained. In continual learning, field-preservation regularization complements replay and distillation: on Split CIFAR-100, DER++ with field preservation improves average accuracy, backward transfer, and field-retention metrics. These results identify propagation-field quality as a measurable and trainable property of neural networks beyond endpoint performance.",
+    "abs_url": "http://arxiv.org/abs/2605.08529v1",
+    "pdf_url": "https://arxiv.org/pdf/2605.08529v1",
+    "pdf_path": "pdfs/2605.08529v1.pdf",
+    "num_pages": 21,
+    "num_words": 9982
+  },
+  {
+    "doc_id": 33,
+    "id": "2312.13277v2",
+    "title": "Deep Learning on Object-centric 3D Neural Fields",
+    "authors": [
+      "Pierluigi Zama Ramirez",
+      "Luca De Luigi",
+      "Daniele Sirocchi",
+      "Adriano Cardace",
+      "Riccardo Spezialetti",
+      "Francesco Ballerini",
+      "Samuele Salti",
+      "Luigi Di Stefano"
+    ],
+    "published": "2023-12-20T18:56:45Z",
+    "updated": "2024-07-15T16:13:05Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "In recent years, Neural Fields (NFs) have emerged as an effective tool for encoding diverse continuous signals such as images, videos, audio, and 3D shapes. When applied to 3D data, NFs offer a solution to the fragmentation and limitations associated with prevalent discrete representations. However, given that NFs are essentially neural networks, it remains unclear whether and how they can be seamlessly integrated into deep learning pipelines for solving downstream tasks. This paper addresses this research problem and introduces nf2vec, a framework capable of generating a compact latent representation for an input NF in a single inference pass. We demonstrate that nf2vec effectively embeds 3D objects represented by the input NFs and showcase how the resulting embeddings can be employed in deep learning pipelines to successfully address various tasks, all while processing exclusively NFs. We test this framework on several NFs used to represent 3D surfaces, such as unsigned/signed distance and occupancy fields. Moreover, we demonstrate the effectiveness of our approach with more complex NFs that encompass both geometry and appearance of 3D objects such as neural radiance fields.",
+    "abs_url": "http://arxiv.org/abs/2312.13277v2",
+    "pdf_url": "https://arxiv.org/pdf/2312.13277v2",
+    "pdf_path": "pdfs/2312.13277v2.pdf",
+    "num_pages": 17,
+    "num_words": 12786
+  },
+  {
+    "doc_id": 34,
+    "id": "1404.1559v1",
+    "title": "Sparse Coding: A Deep Learning using Unlabeled Data for High - Level Representation",
+    "authors": [
+      "R. Vidya",
+      "Dr. G. M. Nasira",
+      "R. P. Jaia Priyankka"
+    ],
+    "published": "2014-04-06T09:50:45Z",
+    "updated": "2014-04-06T09:50:45Z",
+    "categories": [
+      "cs.LG",
+      "cs.NE"
+    ],
+    "abstract": "Sparse coding algorithm is an learning algorithm mainly for unsupervised feature for finding succinct, a little above high - level Representation of inputs, and it has successfully given a way for Deep learning. Our objective is to use High - Level Representation data in form of unlabeled category to help unsupervised learning task. when compared with labeled data, unlabeled data is easier to acquire because, unlike labeled data it does not follow some particular class labels. This really makes the Deep learning wider and applicable to practical problems and learning. The main problem with sparse coding is it uses Quadratic loss function and Gaussian noise mode. So, its performs is very poor when binary or integer value or other Non- Gaussian type data is applied. Thus first we propose an algorithm for solving the L1 - regularized convex optimization algorithm for the problem to allow High - Level Representation of unlabeled data. Through this we derive a optimal solution for describing an approach to Deep learning algorithm by using sparse code.",
+    "abs_url": "http://arxiv.org/abs/1404.1559v1",
+    "pdf_url": "https://arxiv.org/pdf/1404.1559v1",
+    "pdf_path": "pdfs/1404.1559v1.pdf",
+    "num_pages": 4,
+    "num_words": 2476
+  },
+  {
+    "doc_id": 35,
+    "id": "1811.10041v1",
+    "title": "BDLOB: Bayesian Deep Convolutional Neural Networks for Limit Order Books",
+    "authors": [
+      "Zihao Zhang",
+      "Stefan Zohren",
+      "Stephen Roberts"
+    ],
+    "published": "2018-11-25T15:53:31Z",
+    "updated": "2018-11-25T15:53:31Z",
+    "categories": [
+      "q-fin.CP"
+    ],
+    "abstract": "We showcase how dropout variational inference can be applied to a large-scale deep learning model that predicts price movements from limit order books (LOBs), the canonical data source representing trading and pricing movements. We demonstrate that uncertainty information derived from posterior predictive distributions can be utilised for position sizing, avoiding unnecessary trades and improving profits. Further, we test our models by using millions of observations across several instruments and markets from the London Stock Exchange. Our results suggest that those Bayesian techniques not only deliver uncertainty information that can be used for trading but also improve predictive performance as stochastic regularisers. To the best of our knowledge, we are the first to apply Bayesian networks to LOBs.",
+    "abs_url": "http://arxiv.org/abs/1811.10041v1",
+    "pdf_url": "https://arxiv.org/pdf/1811.10041v1",
+    "pdf_path": "pdfs/1811.10041v1.pdf",
+    "num_pages": 6,
+    "num_words": 2852
+  },
+  {
+    "doc_id": 36,
+    "id": "1910.01716v4",
+    "title": "False Data Injection Attacks in Internet of Things and Deep Learning enabled Predictive Analytics",
+    "authors": [
+      "Gautam Raj Mode",
+      "Prasad Calyam",
+      "Khaza Anuarul Hoque"
+    ],
+    "published": "2019-10-03T20:50:08Z",
+    "updated": "2019-12-13T00:07:14Z",
+    "categories": [
+      "cs.LG",
+      "cs.PF",
+      "eess.SP",
+      "stat.ML"
+    ],
+    "abstract": "Industry 4.0 is the latest industrial revolution primarily merging automation with advanced manufacturing to reduce direct human effort and resources. Predictive maintenance (PdM) is an industry 4.0 solution, which facilitates predicting faults in a component or a system powered by state-of-the-art machine learning (ML) algorithms and the Internet-of-Things (IoT) sensors. However, IoT sensors and deep learning (DL) algorithms, both are known for their vulnerabilities to cyber-attacks. In the context of PdM systems, such attacks can have catastrophic consequences as they are hard to detect due to the nature of the attack. To date, the majority of the published literature focuses on the accuracy of DL enabled PdM systems and often ignores the effect of such attacks. In this paper, we demonstrate the effect of IoT sensor attacks on a PdM system. At first, we use three state-of-the-art DL algorithms, specifically, Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), and Convolutional Neural Network (CNN) for predicting the Remaining Useful Life (RUL) of a turbofan engine using NASA's C-MAPSS dataset. The obtained results show that the GRU-based PdM model outperforms some of the recent literature on RUL prediction using the C-MAPSS dataset. Afterward, we model two different types of false data injection attacks (FDIA) on turbofan engine sensor data and evaluate their impact on CNN, LSTM, and GRU-based PdM systems. The obtained results demonstrate that FDI attacks on even a few IoT sensors can strongly defect the RUL prediction. However, the GRU-based PdM model performs better in terms of accuracy and resiliency. Lastly, we perform a study on the GRU-based PdM model using four different GRU networks with different sequence lengths. Our experiments reveal an interesting relationship between the accuracy, resiliency and sequence length for the GRU-based PdM models.",
+    "abs_url": "http://arxiv.org/abs/1910.01716v4",
+    "pdf_url": "https://arxiv.org/pdf/1910.01716v4",
+    "pdf_path": "pdfs/1910.01716v4.pdf",
+    "num_pages": 11,
+    "num_words": 9794
+  },
+  {
+    "doc_id": 37,
+    "id": "1709.01620v4",
+    "title": "Deep Learning Techniques for Music Generation -- A Survey",
+    "authors": [
+      "Jean-Pierre Briot",
+      "Gaëtan Hadjeres",
+      "François-David Pachet"
+    ],
+    "published": "2017-09-05T23:12:01Z",
+    "updated": "2019-08-07T19:25:30Z",
+    "categories": [
+      "cs.SD",
+      "cs.LG"
+    ],
+    "abstract": "This paper is a survey and an analysis of different ways of using deep learning (deep artificial neural networks) to generate musical content. We propose a methodology based on five dimensions for our analysis: Objective - What musical content is to be generated? Examples are: melody, polyphony, accompaniment or counterpoint. - For what destination and for what use? To be performed by a human(s) (in the case of a musical score), or by a machine (in the case of an audio file). Representation - What are the concepts to be manipulated? Examples are: waveform, spectrogram, note, chord, meter and beat. - What format is to be used? Examples are: MIDI, piano roll or text. - How will the representation be encoded? Examples are: scalar, one-hot or many-hot. Architecture - What type(s) of deep neural network is (are) to be used? Examples are: feedforward network, recurrent network, autoencoder or generative adversarial networks. Challenge - What are the limitations and open challenges? Examples are: variability, interactivity and creativity. Strategy - How do we model and control the process of generation? Examples are: single-step feedforward, iterative feedforward, sampling or input manipulation. For each dimension, we conduct a comparative analysis of various models and techniques and we propose some tentative multidimensional typology. This typology is bottom-up, based on the analysis of many existing deep-learning based systems for music generation selected from the relevant literature. These systems are described and are used to exemplify the various choices of objective, representation, architecture, challenge and strategy. The last section includes some discussion and some prospects.",
+    "abs_url": "http://arxiv.org/abs/1709.01620v4",
+    "pdf_url": "https://arxiv.org/pdf/1709.01620v4",
+    "pdf_path": "pdfs/1709.01620v4.pdf",
+    "num_pages": 209,
+    "num_words": 74153
+  },
+  {
+    "doc_id": 38,
+    "id": "2302.12168v2",
+    "title": "A comparative assessment of deep learning models for day-ahead load forecasting: Investigating key accuracy drivers",
+    "authors": [
+      "Sotiris Pelekis",
+      "Ioannis-Konstantinos Seisopoulos",
+      "Evangelos Spiliotis",
+      "Theodosios Pountridis",
+      "Evangelos Karakolis",
+      "Spiros Mouzakitis",
+      "Dimitris Askounis"
+    ],
+    "published": "2023-02-23T17:11:04Z",
+    "updated": "2023-09-25T13:57:27Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Short-term load forecasting (STLF) is vital for the effective and economic operation of power grids and energy markets. However, the non-linearity and non-stationarity of electricity demand as well as its dependency on various external factors renders STLF a challenging task. To that end, several deep learning models have been proposed in the literature for STLF, reporting promising results. In order to evaluate the accuracy of said models in day-ahead forecasting settings, in this paper we focus on the national net aggregated STLF of Portugal and conduct a comparative study considering a set of indicative, well-established deep autoregressive models, namely multi-layer perceptrons (MLP), long short-term memory networks (LSTM), neural basis expansion coefficient analysis (N-BEATS), temporal convolutional networks (TCN), and temporal fusion transformers (TFT). Moreover, we identify factors that significantly affect the demand and investigate their impact on the accuracy of each model. Our results suggest that N-BEATS consistently outperforms the rest of the examined models. MLP follows, providing further evidence towards the use of feed-forward networks over relatively more sophisticated architectures. Finally, certain calendar and weather features like the hour of the day and the temperature are identified as key accuracy drivers, providing insights regarding the forecasting approach that should be used per case.",
+    "abs_url": "http://arxiv.org/abs/2302.12168v2",
+    "pdf_url": "https://arxiv.org/pdf/2302.12168v2",
+    "pdf_path": "pdfs/2302.12168v2.pdf",
+    "num_pages": 27,
+    "num_words": 15193
+  },
+  {
+    "doc_id": 39,
+    "id": "1603.07704v2",
+    "title": "Probabilistic Reasoning via Deep Learning: Neural Association Models",
+    "authors": [
+      "Quan Liu",
+      "Hui Jiang",
+      "Andrew Evdokimov",
+      "Zhen-Hua Ling",
+      "Xiaodan Zhu",
+      "Si Wei",
+      "Yu Hu"
+    ],
+    "published": "2016-03-24T18:54:18Z",
+    "updated": "2016-08-03T14:31:17Z",
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "abstract": "In this paper, we propose a new deep learning approach, called neural association model (NAM), for probabilistic reasoning in artificial intelligence. We propose to use neural networks to model association between any two events in a domain. Neural networks take one event as input and compute a conditional probability of the other event to model how likely these two events are to be associated. The actual meaning of the conditional probabilities varies between applications and depends on how the models are trained. In this work, as two case studies, we have investigated two NAM structures, namely deep neural networks (DNN) and relation-modulated neural nets (RMNN), on several probabilistic reasoning tasks in AI, including recognizing textual entailment, triple classification in multi-relational knowledge bases and commonsense reasoning. Experimental results on several popular datasets derived from WordNet, FreeBase and ConceptNet have all demonstrated that both DNNs and RMNNs perform equally well and they can significantly outperform the conventional methods available for these reasoning tasks. Moreover, compared with DNNs, RMNNs are superior in knowledge transfer, where a pre-trained model can be quickly extended to an unseen relation after observing only a few training samples. To further prove the effectiveness of the proposed models, in this work, we have applied NAMs to solving challenging Winograd Schema (WS) problems. Experiments conducted on a set of WS problems prove that the proposed models have the potential for commonsense reasoning.",
+    "abs_url": "http://arxiv.org/abs/1603.07704v2",
+    "pdf_url": "https://arxiv.org/pdf/1603.07704v2",
+    "pdf_path": "pdfs/1603.07704v2.pdf",
+    "num_pages": 12,
+    "num_words": 9395
+  },
+  {
+    "doc_id": 40,
+    "id": "2301.04614v1",
+    "title": "Real-time simulation of viscoelastic tissue behavior with physics-guided deep learning",
+    "authors": [
+      "Mohammad Karami",
+      "Hervé Lombaert",
+      "David Rivest-Hénault"
+    ],
+    "published": "2023-01-11T18:17:10Z",
+    "updated": "2023-01-11T18:17:10Z",
+    "categories": [
+      "cs.LG",
+      "cond-mat.soft",
+      "physics.comp-ph",
+      "q-bio.TO"
+    ],
+    "abstract": "Finite element methods (FEM) are popular approaches for simulation of soft tissues with elastic or viscoelastic behavior. However, their usage in real-time applications, such as in virtual reality surgical training, is limited by computational cost. In this application scenario, which typically involves transportable simulators, the computing hardware severely constrains the size or the level of details of the simulated scene. To address this limitation, data-driven approaches have been suggested to simulate mechanical deformations by learning the mapping rules from FEM generated datasets. Herein, we propose a deep learning method for predicting displacement fields of soft tissues with viscoelastic properties. The main contribution of this work is the use of a physics-guided loss function for the optimization of the deep learning model parameters. The proposed deep learning model is based on convolutional (CNN) and recurrent layers (LSTM) to predict spatiotemporal variations. It is augmented with a mass conservation law in the lost function to prevent the generation of physically inconsistent results. The deep learning model is trained on a set of FEM datasets that are generated from a commercially available state-of-the-art numerical neurosurgery simulator. The use of the physics-guided loss function in a deep learning model has led to a better generalization in the prediction of deformations in unseen simulation cases. Moreover, the proposed method achieves a better accuracy over the conventional CNN models, where improvements were observed in unseen tissue from 8% to 30% depending on the magnitude of external forces. It is hoped that the present investigation will help in filling the gap in applying deep learning in virtual reality simulators, hence improving their computational performance (compared to FEM simulations) and ultimately their usefulness.",
+    "abs_url": "http://arxiv.org/abs/2301.04614v1",
+    "pdf_url": "https://arxiv.org/pdf/2301.04614v1",
+    "pdf_path": "pdfs/2301.04614v1.pdf",
+    "num_pages": 11,
+    "num_words": 7006
+  },
+  {
+    "doc_id": 41,
+    "id": "2406.02024v3",
+    "title": "Verifying the Generalization of Deep Learning to Out-of-Distribution Domains",
+    "authors": [
+      "Guy Amir",
+      "Osher Maayan",
+      "Tom Zelazny",
+      "Guy Katz",
+      "Michael Schapira"
+    ],
+    "published": "2024-06-04T07:02:59Z",
+    "updated": "2024-06-30T07:44:53Z",
+    "categories": [
+      "cs.LG",
+      "cs.LO"
+    ],
+    "abstract": "Deep neural networks (DNNs) play a crucial role in the field of machine learning, demonstrating state-of-the-art performance across various application domains. However, despite their success, DNN-based models may occasionally exhibit challenges with generalization, i.e., may fail to handle inputs that were not encountered during training. This limitation is a significant challenge when it comes to deploying deep learning for safety-critical tasks, as well as in real-world settings characterized by substantial variability. We introduce a novel approach for harnessing DNN verification technology to identify DNN-driven decision rules that exhibit robust generalization to previously unencountered input domains. Our method assesses generalization within an input domain by measuring the level of agreement between independently trained deep neural networks for inputs in this domain. We also efficiently realize our approach by using off-the-shelf DNN verification engines, and extensively evaluate it on both supervised and unsupervised DNN benchmarks, including a deep reinforcement learning (DRL) system for Internet congestion control -- demonstrating the applicability of our approach for real-world settings. Moreover, our research introduces a fresh objective for formal verification, offering the prospect of mitigating the challenges linked to deploying DNN-driven systems in real-world scenarios.",
+    "abs_url": "http://arxiv.org/abs/2406.02024v3",
+    "pdf_url": "https://arxiv.org/pdf/2406.02024v3",
+    "pdf_path": "pdfs/2406.02024v3.pdf",
+    "num_pages": 74,
+    "num_words": 23591
+  },
+  {
+    "doc_id": 42,
+    "id": "2011.12737v1",
+    "title": "Ranking Deep Learning Generalization using Label Variation in Latent Geometry Graphs",
+    "authors": [
+      "Carlos Lassance",
+      "Louis Béthune",
+      "Myriam Bontonou",
+      "Mounia Hamidouche",
+      "Vincent Gripon"
+    ],
+    "published": "2020-11-25T13:49:21Z",
+    "updated": "2020-11-25T13:49:21Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Measuring the generalization performance of a Deep Neural Network (DNN) without relying on a validation set is a difficult task. In this work, we propose exploiting Latent Geometry Graphs (LGGs) to represent the latent spaces of trained DNN architectures. Such graphs are obtained by connecting samples that yield similar latent representations at a given layer of the considered DNN. We then obtain a generalization score by looking at how strongly connected are samples of distinct classes in LGGs. This score allowed us to rank 3rd on the NeurIPS 2020 Predicting Generalization in Deep Learning (PGDL) competition.",
+    "abs_url": "http://arxiv.org/abs/2011.12737v1",
+    "pdf_url": "https://arxiv.org/pdf/2011.12737v1",
+    "pdf_path": "pdfs/2011.12737v1.pdf",
+    "num_pages": 5,
+    "num_words": 2496
+  },
+  {
+    "doc_id": 43,
+    "id": "1802.10215v2",
+    "title": "Var-CNN: A Data-Efficient Website Fingerprinting Attack Based on Deep Learning",
+    "authors": [
+      "Sanjit Bhat",
+      "David Lu",
+      "Albert Kwon",
+      "Srinivas Devadas"
+    ],
+    "published": "2018-02-28T00:21:09Z",
+    "updated": "2019-07-23T23:37:57Z",
+    "categories": [
+      "cs.CR",
+      "cs.LG"
+    ],
+    "abstract": "In recent years, there have been several works that use website fingerprinting techniques to enable a local adversary to determine which website a Tor user visits. While the current state-of-the-art attack, which uses deep learning, outperforms prior art with medium to large amounts of data, it attains marginal to no accuracy improvements when both use small amounts of training data. In this work, we propose Var-CNN, a website fingerprinting attack that leverages deep learning techniques along with novel insights specific to packet sequence classification. In open-world settings with large amounts of data, Var-CNN attains over $1\\%$ higher true positive rate (TPR) than state-of-the-art attacks while achieving $4\\times$ lower false positive rate (FPR). Var-CNN's improvements are especially notable in low-data scenarios, where it reduces the FPR of prior art by $3.12\\%$ while increasing the TPR by $13\\%$. Overall, insights used to develop Var-CNN can be applied to future deep learning based attacks, and substantially reduce the amount of training data needed to perform a successful website fingerprinting attack. This shortens the time needed for data collection and lowers the likelihood of having data staleness issues.",
+    "abs_url": "http://arxiv.org/abs/1802.10215v2",
+    "pdf_url": "https://arxiv.org/pdf/1802.10215v2",
+    "pdf_path": "pdfs/1802.10215v2.pdf",
+    "num_pages": 19,
+    "num_words": 12181
+  },
+  {
+    "doc_id": 44,
+    "id": "2011.06220v3",
+    "title": "Artificial Neural Variability for Deep Learning: On Overfitting, Noise Memorization, and Catastrophic Forgetting",
+    "authors": [
+      "Zeke Xie",
+      "Fengxiang He",
+      "Shaopeng Fu",
+      "Issei Sato",
+      "Dacheng Tao",
+      "Masashi Sugiyama"
+    ],
+    "published": "2020-11-12T06:06:33Z",
+    "updated": "2021-05-10T12:44:20Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Deep learning is often criticized by two serious issues which rarely exist in natural nervous systems: overfitting and catastrophic forgetting. It can even memorize randomly labelled data, which has little knowledge behind the instance-label pairs. When a deep network continually learns over time by accommodating new tasks, it usually quickly overwrites the knowledge learned from previous tasks. Referred to as the {\\it neural variability}, it is well-known in neuroscience that human brain reactions exhibit substantial variability even in response to the same stimulus. This mechanism balances accuracy and plasticity/flexibility in the motor learning of natural nervous systems. Thus it motivates us to design a similar mechanism named {\\it artificial neural variability} (ANV), which helps artificial neural networks learn some advantages from ``natural'' neural networks. We rigorously prove that ANV plays as an implicit regularizer of the mutual information between the training data and the learned model. This result theoretically guarantees ANV a strictly improved generalizability, robustness to label noise, and robustness to catastrophic forgetting. We then devise a {\\it neural variable risk minimization} (NVRM) framework and {\\it neural variable optimizers} to achieve ANV for conventional network architectures in practice. The empirical studies demonstrate that NVRM can effectively relieve overfitting, label noise memorization, and catastrophic forgetting at negligible costs. \\footnote{Code: \\url{https://github.com/zeke-xie/artificial-neural-variability-for-deep-learning}.",
+    "abs_url": "http://arxiv.org/abs/2011.06220v3",
+    "pdf_url": "https://arxiv.org/pdf/2011.06220v3",
+    "pdf_path": "pdfs/2011.06220v3.pdf",
+    "num_pages": 20,
+    "num_words": 11020
+  },
+  {
+    "doc_id": 45,
+    "id": "1802.00385v2",
+    "title": "A Unified Deep Learning Architecture for Abuse Detection",
+    "authors": [
+      "Antigoni-Maria Founta",
+      "Despoina Chatzakou",
+      "Nicolas Kourtellis",
+      "Jeremy Blackburn",
+      "Athena Vakali",
+      "Ilias Leontiadis"
+    ],
+    "published": "2018-02-01T16:48:39Z",
+    "updated": "2018-02-21T14:19:57Z",
+    "categories": [
+      "cs.CL",
+      "cs.SI"
+    ],
+    "abstract": "Hate speech, offensive language, sexism, racism and other types of abusive behavior have become a common phenomenon in many online social media platforms. In recent years, such diverse abusive behaviors have been manifesting with increased frequency and levels of intensity. This is due to the openness and willingness of popular media platforms, such as Twitter and Facebook, to host content of sensitive or controversial topics. However, these platforms have not adequately addressed the problem of online abusive behavior, and their responsiveness to the effective detection and blocking of such inappropriate behavior remains limited. In the present paper, we study this complex problem by following a more holistic approach, which considers the various aspects of abusive behavior. To make the approach tangible, we focus on Twitter data and analyze user and textual properties from different angles of abusive posting behavior. We propose a deep learning architecture, which utilizes a wide variety of available metadata, and combines it with automatically-extracted hidden patterns within the text of the tweets, to detect multiple abusive behavioral norms which are highly inter-related. We apply this unified architecture in a seamless, transparent fashion to detect different types of abusive behavior (hate speech, sexism vs. racism, bullying, sarcasm, etc.) without the need for any tuning of the model architecture for each task. We test the proposed approach with multiple datasets addressing different and multiple abusive behaviors on Twitter. Our results demonstrate that it largely outperforms the state-of-art methods (between 21 and 45\\% improvement in AUC, depending on the dataset).",
+    "abs_url": "http://arxiv.org/abs/1802.00385v2",
+    "pdf_url": "https://arxiv.org/pdf/1802.00385v2",
+    "pdf_path": "pdfs/1802.00385v2.pdf",
+    "num_pages": 11,
+    "num_words": 9471
+  },
+  {
+    "doc_id": 46,
+    "id": "2507.13458v1",
+    "title": "Domain-randomized deep learning for neuroimage analysis",
+    "authors": [
+      "Malte Hoffmann"
+    ],
+    "published": "2025-07-17T18:07:42Z",
+    "updated": "2025-07-17T18:07:42Z",
+    "categories": [
+      "eess.IV",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Deep learning has revolutionized neuroimage analysis by delivering unprecedented speed and accuracy. However, the narrow scope of many training datasets constrains model robustness and generalizability. This challenge is particularly acute in magnetic resonance imaging (MRI), where image appearance varies widely across pulse sequences and scanner hardware. A recent domain-randomization strategy addresses the generalization problem by training deep neural networks on synthetic images with randomized intensities and anatomical content. By generating diverse data from anatomical segmentation maps, the approach enables models to accurately process image types unseen during training, without retraining or fine-tuning. It has demonstrated effectiveness across modalities including MRI, computed tomography, positron emission tomography, and optical coherence tomography, as well as beyond neuroimaging in ultrasound, electron and fluorescence microscopy, and X-ray microtomography. This tutorial paper reviews the principles, implementation, and potential of the synthesis-driven training paradigm. It highlights key benefits, such as improved generalization and resistance to overfitting, while discussing trade-offs such as increased computational demands. Finally, the article explores practical considerations for adopting the technique, aiming to accelerate the development of generalizable tools that make deep learning more accessible to domain experts without extensive computational resources or machine learning knowledge.",
+    "abs_url": "http://arxiv.org/abs/2507.13458v1",
+    "pdf_url": "https://arxiv.org/pdf/2507.13458v1",
+    "pdf_path": "pdfs/2507.13458v1.pdf",
+    "num_pages": 12,
+    "num_words": 10079
+  },
+  {
+    "doc_id": 47,
+    "id": "2004.14942v1",
+    "title": "Memristors -- from In-memory computing, Deep Learning Acceleration, Spiking Neural Networks, to the Future of Neuromorphic and Bio-inspired Computing",
+    "authors": [
+      "Adnan Mehonic",
+      "Abu Sebastian",
+      "Bipin Rajendran",
+      "Osvaldo Simeone",
+      "Eleni Vasilaki",
+      "Anthony J. Kenyon"
+    ],
+    "published": "2020-04-30T16:49:03Z",
+    "updated": "2020-04-30T16:49:03Z",
+    "categories": [
+      "cs.ET",
+      "cs.NE"
+    ],
+    "abstract": "Machine learning, particularly in the form of deep learning, has driven most of the recent fundamental developments in artificial intelligence. Deep learning is based on computational models that are, to a certain extent, bio-inspired, as they rely on networks of connected simple computing units operating in parallel. Deep learning has been successfully applied in areas such as object/pattern recognition, speech and natural language processing, self-driving vehicles, intelligent self-diagnostics tools, autonomous robots, knowledgeable personal assistants, and monitoring. These successes have been mostly supported by three factors: availability of vast amounts of data, continuous growth in computing power, and algorithmic innovations. The approaching demise of Moore's law, and the consequent expected modest improvements in computing power that can be achieved by scaling, raise the question of whether the described progress will be slowed or halted due to hardware limitations. This paper reviews the case for a novel beyond CMOS hardware technology, memristors, as a potential solution for the implementation of power-efficient in-memory computing, deep learning accelerators, and spiking neural networks. Central themes are the reliance on non-von-Neumann computing architectures and the need for developing tailored learning and inference algorithms. To argue that lessons from biology can be useful in providing directions for further progress in artificial intelligence, we briefly discuss an example based reservoir computing. We conclude the review by speculating on the big picture view of future neuromorphic and brain-inspired computing systems.",
+    "abs_url": "http://arxiv.org/abs/2004.14942v1",
+    "pdf_url": "https://arxiv.org/pdf/2004.14942v1",
+    "pdf_path": "pdfs/2004.14942v1.pdf",
+    "num_pages": 30,
+    "num_words": 15373
+  },
+  {
+    "doc_id": 48,
+    "id": "2109.07321v1",
+    "title": "PoWareMatch: a Quality-aware Deep Learning Approach to Improve Human Schema Matching",
+    "authors": [
+      "Roee Shraga",
+      "Avigdor Gal"
+    ],
+    "published": "2021-09-15T14:24:56Z",
+    "updated": "2021-09-15T14:24:56Z",
+    "categories": [
+      "cs.DB",
+      "cs.HC",
+      "cs.LG"
+    ],
+    "abstract": "Schema matching is a core task of any data integration process. Being investigated in the fields of databases, AI, Semantic Web and data mining for many years, the main challenge remains the ability to generate quality matches among data concepts (e.g., database attributes). In this work, we examine a novel angle on the behavior of humans as matchers, studying match creation as a process. We analyze the dynamics of common evaluation measures (precision, recall, and f-measure), with respect to this angle and highlight the need for unbiased matching to support this analysis. Unbiased matching, a newly defined concept that describes the common assumption that human decisions represent reliable assessments of schemata correspondences, is, however, not an inherent property of human matchers. In what follows, we design PoWareMatch that makes use of a deep learning mechanism to calibrate and filter human matching decisions adhering the quality of a match, which are then combined with algorithmic matching to generate better match results. We provide an empirical evidence, established based on an experiment with more than 200 human matchers over common benchmarks, that PoWareMatch predicts well the benefit of extending the match with an additional correspondence and generates high quality matches. In addition, PoWareMatch outperforms state-of-the-art matching algorithms.",
+    "abs_url": "http://arxiv.org/abs/2109.07321v1",
+    "pdf_url": "https://arxiv.org/pdf/2109.07321v1",
+    "pdf_path": "pdfs/2109.07321v1.pdf",
+    "num_pages": 36,
+    "num_words": 18516
+  },
+  {
+    "doc_id": 49,
+    "id": "2111.04736v1",
+    "title": "Multi-Modality Cardiac Image Analysis with Deep Learning",
+    "authors": [
+      "Lei Li",
+      "Fuping Wu",
+      "Sihang Wang",
+      "Xiahai Zhuang"
+    ],
+    "published": "2021-11-08T12:54:11Z",
+    "updated": "2021-11-08T12:54:11Z",
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ],
+    "abstract": "Accurate cardiac computing, analysis and modeling from multi-modality images are important for the diagnosis and treatment of cardiac disease. Late gadolinium enhancement magnetic resonance imaging (LGE MRI) is a promising technique to visualize and quantify myocardial infarction (MI) and atrial scars. Automating quantification of MI and atrial scars can be challenging due to the low image quality and complex enhancement patterns of LGE MRI. Moreover, compared with the other sequences LGE MRIs with gold standard labels are particularly limited, which represents another obstacle for developing novel algorithms for automatic segmentation and quantification of LGE MRIs. This chapter aims to summarize the state-of-the-art and our recent advanced contributions on deep learning based multi-modality cardiac image analysis. Firstly, we introduce two benchmark works for multi-sequence cardiac MRI based myocardial and pathology segmentation. Secondly, two novel frameworks for left atrial scar segmentation and quantification from LGE MRI were presented. Thirdly, we present three unsupervised domain adaptation techniques for cross-modality cardiac image segmentation.",
+    "abs_url": "http://arxiv.org/abs/2111.04736v1",
+    "pdf_url": "https://arxiv.org/pdf/2111.04736v1",
+    "pdf_path": "pdfs/2111.04736v1.pdf",
+    "num_pages": 36,
+    "num_words": 13600
+  },
+  {
+    "doc_id": 50,
+    "id": "2006.00684v1",
+    "title": "Symbol Spotting on Digital Architectural Floor Plans Using a Deep Learning-based Framework",
+    "authors": [
+      "Alireza Rezvanifar",
+      "Melissa Cote",
+      "Alexandra Branzan Albu"
+    ],
+    "published": "2020-06-01T03:16:05Z",
+    "updated": "2020-06-01T03:16:05Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "This papers focuses on symbol spotting on real-world digital architectural floor plans with a deep learning (DL)-based framework. Traditional on-the-fly symbol spotting methods are unable to address the semantic challenge of graphical notation variability, i.e. low intra-class symbol similarity, an issue that is particularly important in architectural floor plan analysis. The presence of occlusion and clutter, characteristic of real-world plans, along with a varying graphical symbol complexity from almost trivial to highly complex, also pose challenges to existing spotting methods. In this paper, we address all of the above issues by leveraging recent advances in DL and adapting an object detection framework based on the You-Only-Look-Once (YOLO) architecture. We propose a training strategy based on tiles, avoiding many issues particular to DL-based object detection networks related to the relative small size of symbols compared to entire floor plans, aspect ratios, and data augmentation. Experiments on real-world floor plans demonstrate that our method successfully detects architectural symbols with low intra-class similarity and of variable graphical complexity, even in the presence of heavy occlusion and clutter. Additional experiments on the public SESYD dataset confirm that our proposed approach can deal with various degradation and noise levels and outperforms other symbol spotting methods.",
+    "abs_url": "http://arxiv.org/abs/2006.00684v1",
+    "pdf_url": "https://arxiv.org/pdf/2006.00684v1",
+    "pdf_path": "pdfs/2006.00684v1.pdf",
+    "num_pages": 10,
+    "num_words": 6227
+  },
+  {
+    "doc_id": 51,
+    "id": "1908.06472v1",
+    "title": "Training Deep Learning Models via Synthetic Data: Application in Unmanned Aerial Vehicles",
+    "authors": [
+      "Andreas Kamilaris",
+      "Corjan van den Brink",
+      "Savvas Karatsiolis"
+    ],
+    "published": "2019-08-18T16:25:14Z",
+    "updated": "2019-08-18T16:25:14Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "eess.IV"
+    ],
+    "abstract": "This paper describes preliminary work in the recent promising approach of generating synthetic training data for facilitating the learning procedure of deep learning (DL) models, with a focus on aerial photos produced by unmanned aerial vehicles (UAV). The general concept and methodology are described, and preliminary results are presented, based on a classification problem of fire identification in forests as well as a counting problem of estimating number of houses in urban areas. The proposed technique constitutes a new possibility for the DL community, especially related to UAV-based imagery analysis, with much potential, promising results, and unexplored ground for further research.",
+    "abs_url": "http://arxiv.org/abs/1908.06472v1",
+    "pdf_url": "https://arxiv.org/pdf/1908.06472v1",
+    "pdf_path": "pdfs/1908.06472v1.pdf",
+    "num_pages": 10,
+    "num_words": 3547
+  },
+  {
+    "doc_id": 52,
+    "id": "1801.04354v5",
+    "title": "Black-box Generation of Adversarial Text Sequences to Evade Deep Learning Classifiers",
+    "authors": [
+      "Ji Gao",
+      "Jack Lanchantin",
+      "Mary Lou Soffa",
+      "Yanjun Qi"
+    ],
+    "published": "2018-01-13T00:42:30Z",
+    "updated": "2018-05-23T15:55:55Z",
+    "categories": [
+      "cs.CL",
+      "cs.CR",
+      "cs.IR",
+      "cs.LG"
+    ],
+    "abstract": "Although various techniques have been proposed to generate adversarial samples for white-box attacks on text, little attention has been paid to black-box attacks, which are more realistic scenarios. In this paper, we present a novel algorithm, DeepWordBug, to effectively generate small text perturbations in a black-box setting that forces a deep-learning classifier to misclassify a text input. We employ novel scoring strategies to identify the critical tokens that, if modified, cause the classifier to make an incorrect prediction. Simple character-level transformations are applied to the highest-ranked tokens in order to minimize the edit distance of the perturbation, yet change the original classification. We evaluated DeepWordBug on eight real-world text datasets, including text classification, sentiment analysis, and spam detection. We compare the result of DeepWordBug with two baselines: Random (Black-box) and Gradient (White-box). Our experimental results indicate that DeepWordBug reduces the prediction accuracy of current state-of-the-art deep-learning models, including a decrease of 68\\% on average for a Word-LSTM model and 48\\% on average for a Char-CNN model.",
+    "abs_url": "http://arxiv.org/abs/1801.04354v5",
+    "pdf_url": "https://arxiv.org/pdf/1801.04354v5",
+    "pdf_path": "pdfs/1801.04354v5.pdf",
+    "num_pages": 21,
+    "num_words": 11075
+  },
+  {
+    "doc_id": 53,
+    "id": "1910.11094v1",
+    "title": "An application of a deep learning algorithm for automatic detection of unexpected accidents under bad CCTV monitoring conditions in tunnels",
+    "authors": [
+      "Kyu-Beom Lee",
+      "Hyu-Soung Shin"
+    ],
+    "published": "2019-10-11T04:28:44Z",
+    "updated": "2019-10-11T04:28:44Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "In this paper, Object Detection and Tracking System (ODTS) in combination with a well-known deep learning network, Faster Regional Convolution Neural Network (Faster R-CNN), for Object Detection and Conventional Object Tracking algorithm will be introduced and applied for automatic detection and monitoring of unexpected events on CCTVs in tunnels, which are likely to (1) Wrong-Way Driving (WWD), (2) Stop, (3) Person out of vehicle in tunnel (4) Fire. ODTS accepts a video frame in time as an input to obtain Bounding Box (BBox) results by Object Detection and compares the BBoxs of the current and previous video frames to assign a unique ID number to each moving and detected object. This system makes it possible to track a moving object in time, which is not usual to be achieved in conventional object detection frameworks. A deep learning model in ODTS was trained with a dataset of event images in tunnels to Average Precision (AP) values of 0.8479, 0.7161 and 0.9085 for target objects: Car, Person, and Fire, respectively. Then, based on trained deep learning model, the ODTS based Tunnel CCTV Accident Detection System was tested using four accident videos which including each accident. As a result, the system can detect all accidents within 10 seconds. The more important point is that the detection capacity of ODTS could be enhanced automatically without any changes in the program codes as the training dataset becomes rich.",
+    "abs_url": "http://arxiv.org/abs/1910.11094v1",
+    "pdf_url": "https://arxiv.org/pdf/1910.11094v1",
+    "pdf_path": "pdfs/1910.11094v1.pdf",
+    "num_pages": 5,
+    "num_words": 3977
+  },
+  {
+    "doc_id": 54,
+    "id": "1805.04829v2",
+    "title": "Spatial Uncertainty Sampling for End-to-End Control",
+    "authors": [
+      "Alexander Amini",
+      "Ava Soleimany",
+      "Sertac Karaman",
+      "Daniela Rus"
+    ],
+    "published": "2018-05-13T06:19:14Z",
+    "updated": "2019-05-24T01:10:40Z",
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "abstract": "End-to-end trained neural networks (NNs) are a compelling approach to autonomous vehicle control because of their ability to learn complex tasks without manual engineering of rule-based decisions. However, challenging road conditions, ambiguous navigation situations, and safety considerations require reliable uncertainty estimation for the eventual adoption of full-scale autonomous vehicles. Bayesian deep learning approaches provide a way to estimate uncertainty by approximating the posterior distribution of weights given a set of training data. Dropout training in deep NNs approximates Bayesian inference in a deep Gaussian process and can thus be used to estimate model uncertainty. In this paper, we propose a Bayesian NN for end-to-end control that estimates uncertainty by exploiting feature map correlation during training. This approach achieves improved model fits, as well as tighter uncertainty estimates, than traditional element-wise dropout. We evaluate our algorithms on a challenging dataset collected over many different road types, times of day, and weather conditions, and demonstrate how uncertainties can be used in conjunction with a human controller in a parallel autonomous setting.",
+    "abs_url": "http://arxiv.org/abs/1805.04829v2",
+    "pdf_url": "https://arxiv.org/pdf/1805.04829v2",
+    "pdf_path": "pdfs/1805.04829v2.pdf",
+    "num_pages": 5,
+    "num_words": 2609
+  },
+  {
+    "doc_id": 55,
+    "id": "2311.16109v1",
+    "title": "Transfer Learning between Motor Imagery Datasets using Deep Learning -- Validation of Framework and Comparison of Datasets",
+    "authors": [
+      "Pierre Guetschel",
+      "Michael Tangermann"
+    ],
+    "published": "2023-09-04T20:58:57Z",
+    "updated": "2023-09-04T20:58:57Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.HC",
+      "cs.LG"
+    ],
+    "abstract": "We present a simple deep learning-based framework commonly used in computer vision and demonstrate its effectiveness for cross-dataset transfer learning in mental imagery decoding tasks that are common in the field of Brain-Computer Interfaces (BCI). We investigate, on a large selection of 12 motor-imagery datasets, which ones are well suited for transfer, both as donors and as receivers. Challenges. Deep learning models typically require long training times and are data-hungry, which impedes their use for BCI systems that have to minimize the recording time for (training) examples and are subject to constraints induced by experiments involving human subjects. A solution to both issues is transfer learning, but it comes with its own challenge, i.e., substantial data distribution shifts between datasets, subjects and even between subsequent sessions of the same subject. Approach. For every pair of pre-training (donor) and test (receiver) dataset, we first train a model on the donor before training merely an additional new linear classification layer based on a few receiver trials. Performance of this transfer approach is then tested on other trials of the receiver dataset. Significance. First, we lower the threshold to use transfer learning between motor imagery datasets: the overall framework is extremely simple and nevertheless obtains decent classification scores. Second, we demonstrate that deep learning models are a good option for motor imagery cross-dataset transfer both for the reasons outlined in the first point and because the framework presented is viable in online scenarios. Finally, analysing which datasets are best suited for transfer learning can be used as a reference for future researchers to determine which to use for pre-training or benchmarking.",
+    "abs_url": "http://arxiv.org/abs/2311.16109v1",
+    "pdf_url": "https://arxiv.org/pdf/2311.16109v1",
+    "pdf_path": "pdfs/2311.16109v1.pdf",
+    "num_pages": 15,
+    "num_words": 5314
+  },
+  {
+    "doc_id": 56,
+    "id": "2507.21364v1",
+    "title": "Evaluating Deep Learning Models for African Wildlife Image Classification: From DenseNet to Vision Transformers",
+    "authors": [
+      "Lukman Jibril Aliyu",
+      "Umar Sani Muhammad",
+      "Bilqisu Ismail",
+      "Nasiru Muhammad",
+      "Almustapha A Wakili",
+      "Seid Muhie Yimam",
+      "Shamsuddeen Hassan Muhammad",
+      "Mustapha Abdullahi"
+    ],
+    "published": "2025-07-28T22:18:13Z",
+    "updated": "2025-07-28T22:18:13Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Wildlife populations in Africa face severe threats, with vertebrate numbers declining by over 65% in the past five decades. In response, image classification using deep learning has emerged as a promising tool for biodiversity monitoring and conservation. This paper presents a comparative study of deep learning models for automatically classifying African wildlife images, focusing on transfer learning with frozen feature extractors. Using a public dataset of four species: buffalo, elephant, rhinoceros, and zebra; we evaluate the performance of DenseNet-201, ResNet-152, EfficientNet-B4, and Vision Transformer ViT-H/14. DenseNet-201 achieved the best performance among convolutional networks (67% accuracy), while ViT-H/14 achieved the highest overall accuracy (99%), but with significantly higher computational cost, raising deployment concerns. Our experiments highlight the trade-offs between accuracy, resource requirements, and deployability. The best-performing CNN (DenseNet-201) was integrated into a Hugging Face Gradio Space for real-time field use, demonstrating the feasibility of deploying lightweight models in conservation settings. This work contributes to African-grounded AI research by offering practical insights into model selection, dataset preparation, and responsible deployment of deep learning tools for wildlife conservation.",
+    "abs_url": "http://arxiv.org/abs/2507.21364v1",
+    "pdf_url": "https://arxiv.org/pdf/2507.21364v1",
+    "pdf_path": "pdfs/2507.21364v1.pdf",
+    "num_pages": 8,
+    "num_words": 4036
+  },
+  {
+    "doc_id": 57,
+    "id": "2404.06526v1",
+    "title": "Onboard Processing of Hyperspectral Imagery: Deep Learning Advancements, Methodologies, Challenges, and Emerging Trends",
+    "authors": [
+      "Nafiseh Ghasemi",
+      "Jon Alvarez Justo",
+      "Marco Celesti",
+      "Laurent Despoisse",
+      "Jens Nieke"
+    ],
+    "published": "2024-04-09T14:32:39Z",
+    "updated": "2024-04-09T14:32:39Z",
+    "categories": [
+      "eess.IV"
+    ],
+    "abstract": "Recent advancements in deep learning techniques have spurred considerable interest in their application to hyperspectral imagery processing. This paper provides a comprehensive review of the latest developments in this field, focusing on methodologies, challenges, and emerging trends. Deep learning architectures such as Convolutional Neural Networks (CNNs), Autoencoders, Deep Belief Networks (DBNs), Generative Adversarial Networks (GANs), and Recurrent Neural Networks (RNNs) are examined for their suitability in processing hyperspectral data. Key challenges, including limited training data and computational constraints, are identified, along with strategies such as data augmentation and noise reduction using GANs. The paper discusses the efficacy of different network architectures, highlighting the advantages of lightweight CNN models and 1D CNNs for onboard processing. Moreover, the potential of hardware accelerators, particularly Field Programmable Gate Arrays (FPGAs), for enhancing processing efficiency is explored. The review concludes with insights into ongoing research trends, including the integration of deep learning techniques into Earth observation missions such as the CHIME mission, and emphasizes the need for further exploration and refinement of deep learning methodologies to address the evolving demands of hyperspectral image processing.",
+    "abs_url": "http://arxiv.org/abs/2404.06526v1",
+    "pdf_url": "https://arxiv.org/pdf/2404.06526v1",
+    "pdf_path": "pdfs/2404.06526v1.pdf",
+    "num_pages": 14,
+    "num_words": 8755
+  },
+  {
+    "doc_id": 58,
+    "id": "2512.23753v1",
+    "title": "Generalized Regularized Evidential Deep Learning Models: Theory and Comprehensive Evaluation",
+    "authors": [
+      "Deep Shankar Pandey",
+      "Hyomin Choi",
+      "Qi Yu"
+    ],
+    "published": "2025-12-27T11:26:18Z",
+    "updated": "2025-12-27T11:26:18Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Evidential deep learning (EDL) models, based on Subjective Logic, introduce a principled and computationally efficient way to make deterministic neural networks uncertainty-aware. The resulting evidential models can quantify fine-grained uncertainty using learned evidence. However, the Subjective-Logic framework constrains evidence to be non-negative, requiring specific activation functions whose geometric properties can induce activation-dependent learning-freeze behavior: a regime where gradients become extremely small for samples mapped into low-evidence regions. We theoretically characterize this behavior and analyze how different evidential activations influence learning dynamics. Building on this analysis, we design a general family of activation functions and corresponding evidential regularizers that provide an alternative pathway for consistent evidence updates across activation regimes. Extensive experiments on four benchmark classification problems (MNIST, CIFAR-10, CIFAR-100, and Tiny-ImageNet), two few-shot classification problems, and blind face restoration problem empirically validate the developed theory and demonstrate the effectiveness of the proposed generalized regularized evidential models.",
+    "abs_url": "http://arxiv.org/abs/2512.23753v1",
+    "pdf_url": "https://arxiv.org/pdf/2512.23753v1",
+    "pdf_path": "pdfs/2512.23753v1.pdf",
+    "num_pages": 16,
+    "num_words": 12785
+  },
+  {
+    "doc_id": 59,
+    "id": "2501.01166v2",
+    "title": "Deep Learning in Palmprint Recognition-A Comprehensive Survey",
+    "authors": [
+      "Chengrui Gao",
+      "Ziyuan Yang",
+      "Wei Jia",
+      "Lu Leng",
+      "Bob Zhang",
+      "Andrew Beng Jin Teoh"
+    ],
+    "published": "2025-01-02T09:38:44Z",
+    "updated": "2025-10-21T13:49:34Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Palmprint recognition has emerged as a prominent biometric technology, widely applied in diverse scenarios. Traditional handcrafted methods for palmprint recognition often fall short in representation capability, as they heavily depend on researchers' prior knowledge. Deep learning (DL) has been introduced to address this limitation, leveraging its remarkable successes across various domains. While existing surveys focus narrowly on specific tasks within palmprint recognition-often grounded in traditional methodologies-there remains a significant gap in comprehensive research exploring DL-based approaches across all facets of palmprint recognition. This paper bridges that gap by thoroughly reviewing recent advancements in DL-powered palmprint recognition. The paper systematically examines progress across key tasks, including region-of-interest segmentation, feature extraction, and security/privacy-oriented challenges. Beyond highlighting these advancements, the paper identifies current challenges and uncovers promising opportunities for future research. By consolidating state-of-the-art progress, this review serves as a valuable resource for researchers, enabling them to stay abreast of cutting-edge technologies and drive innovation in palmprint recognition.",
+    "abs_url": "http://arxiv.org/abs/2501.01166v2",
+    "pdf_url": "https://arxiv.org/pdf/2501.01166v2",
+    "pdf_path": "pdfs/2501.01166v2.pdf",
+    "num_pages": 19,
+    "num_words": 16562
+  },
+  {
+    "doc_id": 60,
+    "id": "1610.01076v1",
+    "title": "Tutorial on Answering Questions about Images with Deep Learning",
+    "authors": [
+      "Mateusz Malinowski",
+      "Mario Fritz"
+    ],
+    "published": "2016-10-04T16:29:28Z",
+    "updated": "2016-10-04T16:29:28Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "abstract": "Together with the development of more accurate methods in Computer Vision and Natural Language Understanding, holistic architectures that answer on questions about the content of real-world images have emerged. In this tutorial, we build a neural-based approach to answer questions about images. We base our tutorial on two datasets: (mostly on) DAQUAR, and (a bit on) VQA. With small tweaks the models that we present here can achieve a competitive performance on both datasets, in fact, they are among the best methods that use a combination of LSTM with a global, full frame CNN representation of an image. We hope that after reading this tutorial, the reader will be able to use Deep Learning frameworks, such as Keras and introduced Kraino, to build various architectures that will lead to a further performance improvement on this challenging task.",
+    "abs_url": "http://arxiv.org/abs/1610.01076v1",
+    "pdf_url": "https://arxiv.org/pdf/1610.01076v1",
+    "pdf_path": "pdfs/1610.01076v1.pdf",
+    "num_pages": 27,
+    "num_words": 8000
+  },
+  {
+    "doc_id": 61,
+    "id": "1905.04149v5",
+    "title": "A Survey on Deep Learning-based Non-Invasive Brain Signals:Recent Advances and New Frontiers",
+    "authors": [
+      "Xiang Zhang",
+      "Lina Yao",
+      "Xianzhi Wang",
+      "Jessica Monaghan",
+      "David Mcalpine",
+      "Yu Zhang"
+    ],
+    "published": "2019-05-10T13:04:00Z",
+    "updated": "2020-10-21T23:44:10Z",
+    "categories": [
+      "cs.HC",
+      "cs.LG",
+      "eess.SP",
+      "q-bio.NC"
+    ],
+    "abstract": "Brain-Computer Interface (BCI) bridges the human's neural world and the outer physical world by decoding individuals' brain signals into commands recognizable by computer devices. Deep learning has lifted the performance of brain-computer interface systems significantly in recent years. In this article, we systematically investigate brain signal types for BCI and related deep learning concepts for brain signal analysis. We then present a comprehensive survey of deep learning techniques used for BCI, by summarizing over 230 contributions most published in the past five years. Finally, we discuss the applied areas, opening challenges, and future directions for deep learning-based BCI.",
+    "abs_url": "http://arxiv.org/abs/1905.04149v5",
+    "pdf_url": "https://arxiv.org/pdf/1905.04149v5",
+    "pdf_path": "pdfs/1905.04149v5.pdf",
+    "num_pages": 42,
+    "num_words": 33096
+  },
+  {
+    "doc_id": 62,
+    "id": "2512.14020v1",
+    "title": "Deep Learning Perspective of Scene Understanding in Autonomous Robots",
+    "authors": [
+      "Afia Maham",
+      "Dur E Nayab Tashfa"
+    ],
+    "published": "2025-12-16T02:31:54Z",
+    "updated": "2025-12-16T02:31:54Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "This paper provides a review of deep learning applications in scene understanding in autonomous robots, including innovations in object detection, semantic and instance segmentation, depth estimation, 3D reconstruction, and visual SLAM. It emphasizes how these techniques address limitations of traditional geometric models, improve depth perception in real time despite occlusions and textureless surfaces, and enhance semantic reasoning to understand the environment better. When these perception modules are integrated into dynamic and unstructured environments, they become more effective in decisionmaking, navigation and interaction. Lastly, the review outlines the existing problems and research directions to advance learning-based scene understanding of autonomous robots.",
+    "abs_url": "http://arxiv.org/abs/2512.14020v1",
+    "pdf_url": "https://arxiv.org/pdf/2512.14020v1",
+    "pdf_path": "pdfs/2512.14020v1.pdf",
+    "num_pages": 11,
+    "num_words": 8536
+  },
+  {
+    "doc_id": 63,
+    "id": "2009.10149v2",
+    "title": "Crafting Adversarial Examples for Deep Learning Based Prognostics (Extended Version)",
+    "authors": [
+      "Gautam Raj Mode",
+      "Khaza Anuarul Hoque"
+    ],
+    "published": "2020-09-21T19:43:38Z",
+    "updated": "2020-09-28T15:26:35Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CR",
+      "stat.ML"
+    ],
+    "abstract": "In manufacturing, unexpected failures are considered a primary operational risk, as they can hinder productivity and can incur huge losses. State-of-the-art Prognostics and Health Management (PHM) systems incorporate Deep Learning (DL) algorithms and Internet of Things (IoT) devices to ascertain the health status of equipment, and thus reduce the downtime, maintenance cost and increase the productivity. Unfortunately, IoT sensors and DL algorithms, both are vulnerable to cyber attacks, and hence pose a significant threat to PHM systems. In this paper, we adopt the adversarial example crafting techniques from the computer vision domain and apply them to the PHM domain. Specifically, we craft adversarial examples using the Fast Gradient Sign Method (FGSM) and Basic Iterative Method (BIM) and apply them on the Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), and Convolutional Neural Network (CNN) based PHM models. We evaluate the impact of adversarial attacks using NASA's turbofan engine dataset. The obtained results show that all the evaluated PHM models are vulnerable to adversarial attacks and can cause a serious defect in the remaining useful life estimation. The obtained results also show that the crafted adversarial examples are highly transferable and may cause significant damages to PHM systems.",
+    "abs_url": "http://arxiv.org/abs/2009.10149v2",
+    "pdf_url": "https://arxiv.org/pdf/2009.10149v2",
+    "pdf_path": "pdfs/2009.10149v2.pdf",
+    "num_pages": 9,
+    "num_words": 7184
+  },
+  {
+    "doc_id": 64,
+    "id": "1807.10466v1",
+    "title": "A Deep Learning Framework for Automatic Diagnosis in Lung Cancer",
+    "authors": [
+      "Nikolay Burlutskiy",
+      "Feng Gu",
+      "Lena Kajland Wilen",
+      "Max Backman",
+      "Patrick Micke"
+    ],
+    "published": "2018-07-27T07:32:46Z",
+    "updated": "2018-07-27T07:32:46Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We developed a deep learning framework that helps to automatically identify and segment lung cancer areas in patients' tissue specimens. The study was based on a cohort of lung cancer patients operated at the Uppsala University Hospital. The tissues were reviewed by lung pathologists and then the cores were compiled to tissue micro-arrays (TMAs). For experiments, hematoxylin-eosin stained slides from 712 patients were scanned and then manually annotated. Then these scans and annotations were used to train segmentation models of the developed framework. The performance of the developed deep learning framework was evaluated on fully annotated TMA cores from 178 patients reaching pixel-wise precision of 0.80 and recall of 0.86. Finally, publicly available Stanford TMA cores were used to demonstrate high performance of the framework qualitatively.",
+    "abs_url": "http://arxiv.org/abs/1807.10466v1",
+    "pdf_url": "https://arxiv.org/pdf/1807.10466v1",
+    "pdf_path": "pdfs/1807.10466v1.pdf",
+    "num_pages": 3,
+    "num_words": 1474
+  },
+  {
+    "doc_id": 65,
+    "id": "2501.07923v1",
+    "title": "Aviation Safety Enhancement via NLP & Deep Learning: Classifying Flight Phases in ATSB Safety Reports",
+    "authors": [
+      "Aziida Nanyonga",
+      "Hassan Wasswa",
+      "Graham Wild"
+    ],
+    "published": "2025-01-14T08:18:41Z",
+    "updated": "2025-01-14T08:18:41Z",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "abstract": "Aviation safety is paramount, demanding precise analysis of safety occurrences during different flight phases. This study employs Natural Language Processing (NLP) and Deep Learning models, including LSTM, CNN, Bidirectional LSTM (BLSTM), and simple Recurrent Neural Networks (sRNN), to classify flight phases in safety reports from the Australian Transport Safety Bureau (ATSB). The models exhibited high accuracy, precision, recall, and F1 scores, with LSTM achieving the highest performance of 87%, 88%, 87%, and 88%, respectively. This performance highlights their effectiveness in automating safety occurrence analysis. The integration of NLP and Deep Learning technologies promises transformative enhancements in aviation safety analysis, enabling targeted safety measures and streamlined report handling.",
+    "abs_url": "http://arxiv.org/abs/2501.07923v1",
+    "pdf_url": "https://arxiv.org/pdf/2501.07923v1",
+    "pdf_path": "pdfs/2501.07923v1.pdf",
+    "num_pages": 6,
+    "num_words": 3553
+  },
+  {
+    "doc_id": 66,
+    "id": "2408.00386v1",
+    "title": "What comes after transformers? -- A selective survey connecting ideas in deep learning",
+    "authors": [
+      "Johannes Schneider"
+    ],
+    "published": "2024-08-01T08:50:25Z",
+    "updated": "2024-08-01T08:50:25Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Transformers have become the de-facto standard model in artificial intelligence since 2017 despite numerous shortcomings ranging from energy inefficiency to hallucinations. Research has made a lot of progress in improving elements of transformers, and, more generally, deep learning manifesting in many proposals for architectures, layers, optimization objectives, and optimization techniques. For researchers it is difficult to keep track of such developments on a broader level. We provide a comprehensive overview of the many important, recent works in these areas to those who already have a basic understanding of deep learning. Our focus differs from other works, as we target specifically novel, alternative potentially disruptive approaches to transformers as well as successful ideas of recent deep learning. We hope that such a holistic and unified treatment of influential, recent works and novel ideas helps researchers to form new connections between diverse areas of deep learning. We identify and discuss multiple patterns that summarize the key strategies for successful innovations over the last decade as well as works that can be seen as rising stars. Especially, we discuss attempts on how to improve on transformers covering (partially) proven methods such as state space models but also including far-out ideas in deep learning that seem promising despite not achieving state-of-the-art results. We also cover a discussion on recent state-of-the-art models such as OpenAI's GPT series and Meta's LLama models and, Google's Gemini model family.",
+    "abs_url": "http://arxiv.org/abs/2408.00386v1",
+    "pdf_url": "https://arxiv.org/pdf/2408.00386v1",
+    "pdf_path": "pdfs/2408.00386v1.pdf",
+    "num_pages": 28,
+    "num_words": 12681
+  },
+  {
+    "doc_id": 67,
+    "id": "2205.10745v1",
+    "title": "Classification of Quasars, Galaxies, and Stars in the Mapping of the Universe Multi-modal Deep Learning",
+    "authors": [
+      "Sabeesh Ethiraj",
+      "Bharath Kumar Bolla"
+    ],
+    "published": "2022-05-22T05:17:31Z",
+    "updated": "2022-05-22T05:17:31Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "In this paper, the fourth version the Sloan Digital Sky Survey (SDSS-4), Data Release 16 dataset was used to classify the SDSS dataset into galaxies, stars, and quasars using machine learning and deep learning architectures. We efficiently utilize both image and metadata in tabular format to build a novel multi-modal architecture and achieve state-of-the-art results. In addition, our experiments on transfer learning using Imagenet weights on five different architectures (Resnet-50, DenseNet-121 VGG-16, Xception, and EfficientNet) reveal that freezing all layers and adding a final trainable layer may not be an optimal solution for transfer learning. It is hypothesized that higher the number of trainable layers, higher will be the training time and accuracy of predictions. It is also hypothesized that any subsequent increase in the number of training layers towards the base layers will not increase in accuracy as the pre trained lower layers only help in low level feature extraction which would be quite similar in all the datasets. Hence the ideal level of trainable layers needs to be identified for each model in respect to the number of parameters. For the tabular data, we compared classical machine learning algorithms (Logistic Regression, Random Forest, Decision Trees, Adaboost, LightGBM etc.,) with artificial neural networks. Our works shed new light on transfer learning and multi-modal deep learning architectures. The multi-modal architecture not only resulted in higher metrics (accuracy, precision, recall, F1 score) than models using only image data or tabular data. Furthermore, multi-modal architecture achieved the best metrics in lesser training epochs and improved the metrics on all classes.",
+    "abs_url": "http://arxiv.org/abs/2205.10745v1",
+    "pdf_url": "https://arxiv.org/pdf/2205.10745v1",
+    "pdf_path": "pdfs/2205.10745v1.pdf",
+    "num_pages": 7,
+    "num_words": 4648
+  },
+  {
+    "doc_id": 68,
+    "id": "1903.09233v3",
+    "title": "SkelNetOn 2019: Dataset and Challenge on Deep Learning for Geometric Shape Understanding",
+    "authors": [
+      "Ilke Demir",
+      "Camilla Hahn",
+      "Kathryn Leonard",
+      "Geraldine Morin",
+      "Dana Rahbani",
+      "Athina Panotopoulou",
+      "Amelie Fondevilla",
+      "Elena Balashova",
+      "Bastien Durix",
+      "Adam Kortylewski"
+    ],
+    "published": "2019-03-21T20:43:19Z",
+    "updated": "2019-06-22T21:59:49Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We present SkelNetOn 2019 Challenge and Deep Learning for Geometric Shape Understanding workshop to utilize existing and develop novel deep learning architectures for shape understanding. We observed that unlike traditional segmentation and detection tasks, geometry understanding is still a new area for deep learning techniques. SkelNetOn aims to bring together researchers from different domains to foster learning methods on global shape understanding tasks. We aim to improve and evaluate the state-of-the-art shape understanding approaches, and to serve as reference benchmarks for future research. Similar to other challenges in computer vision, SkelNetOn proposes three datasets and corresponding evaluation methodologies; all coherently bundled in three competitions with a dedicated workshop co-located with CVPR 2019 conference. In this paper, we describe and analyze characteristics of datasets, define the evaluation criteria of the public competitions, and provide baselines for each task.",
+    "abs_url": "http://arxiv.org/abs/1903.09233v3",
+    "pdf_url": "https://arxiv.org/pdf/1903.09233v3",
+    "pdf_path": "pdfs/1903.09233v3.pdf",
+    "num_pages": 9,
+    "num_words": 5963
+  },
+  {
+    "doc_id": 69,
+    "id": "2212.00966v1",
+    "title": "A Hybrid Deep Learning Anomaly Detection Framework for Intrusion Detection",
+    "authors": [
+      "Rahul Kale",
+      "Zhi Lu",
+      "Kar Wai Fok",
+      "Vrizlynn L. L. Thing"
+    ],
+    "published": "2022-12-02T04:40:54Z",
+    "updated": "2022-12-02T04:40:54Z",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Cyber intrusion attacks that compromise the users' critical and sensitive data are escalating in volume and intensity, especially with the growing connections between our daily life and the Internet. The large volume and high complexity of such intrusion attacks have impeded the effectiveness of most traditional defence techniques. While at the same time, the remarkable performance of the machine learning methods, especially deep learning, in computer vision, had garnered research interests from the cyber security community to further enhance and automate intrusion detections. However, the expensive data labeling and limitation of anomalous data make it challenging to train an intrusion detector in a fully supervised manner. Therefore, intrusion detection based on unsupervised anomaly detection is an important feature too. In this paper, we propose a three-stage deep learning anomaly detection based network intrusion attack detection framework. The framework comprises an integration of unsupervised (K-means clustering), semi-supervised (GANomaly) and supervised learning (CNN) algorithms. We then evaluated and showed the performance of our implemented framework on three benchmark datasets: NSL-KDD, CIC-IDS2018, and TON_IoT.",
+    "abs_url": "http://arxiv.org/abs/2212.00966v1",
+    "pdf_url": "https://arxiv.org/pdf/2212.00966v1",
+    "pdf_path": "pdfs/2212.00966v1.pdf",
+    "num_pages": 6,
+    "num_words": 5304
+  },
+  {
+    "doc_id": 70,
+    "id": "2201.02093v1",
+    "title": "Deep Learning Based Classification System For Recognizing Local Spinach",
+    "authors": [
+      "Mirajul Islam",
+      "Nushrat Jahan Ria",
+      "Jannatul Ferdous Ani",
+      "Abu Kaisar Mohammad Masum",
+      "Sheikh Abujar",
+      "Syed Akhter Hossain"
+    ],
+    "published": "2022-01-06T15:10:41Z",
+    "updated": "2022-01-06T15:10:41Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "eess.IV"
+    ],
+    "abstract": "A deep learning model gives an incredible result for image processing by studying from the trained dataset. Spinach is a leaf vegetable that contains vitamins and nutrients. In our research, a Deep learning method has been used that can automatically identify spinach and this method has a dataset of a total of five species of spinach that contains 3785 images. Four Convolutional Neural Network (CNN) models were used to classify our spinach. These models give more accurate results for image classification. Before applying these models there is some preprocessing of the image data. For the preprocessing of data, some methods need to happen. Those are RGB conversion, filtering, resize & rescaling, and categorization. After applying these methods image data are pre-processed and ready to be used in the classifier algorithms. The accuracy of these classifiers is in between 98.68% - 99.79%. Among those models, VGG16 achieved the highest accuracy of 99.79%.",
+    "abs_url": "http://arxiv.org/abs/2201.02093v1",
+    "pdf_url": "https://arxiv.org/pdf/2201.02093v1",
+    "pdf_path": "pdfs/2201.02093v1.pdf",
+    "num_pages": 10,
+    "num_words": 3379
+  },
+  {
+    "doc_id": 71,
+    "id": "1811.03390v2",
+    "title": "Bayesian Deep Learning for Exoplanet Atmospheric Retrieval",
+    "authors": [
+      "Frank Soboczenski",
+      "Michael D. Himes",
+      "Molly D. O'Beirne",
+      "Simone Zorzan",
+      "Atilim Gunes Baydin",
+      "Adam D. Cobb",
+      "Yarin Gal",
+      "Daniel Angerhausen",
+      "Massimo Mascaro",
+      "Giada N. Arney",
+      "Shawn D. Domagal-Goldman"
+    ],
+    "published": "2018-11-08T13:03:08Z",
+    "updated": "2018-12-02T13:01:22Z",
+    "categories": [
+      "astro-ph.EP",
+      "cs.LG"
+    ],
+    "abstract": "Over the past decade, the study of extrasolar planets has evolved rapidly from plain detection and identification to comprehensive categorization and characterization of exoplanet systems and their atmospheres. Atmospheric retrieval, the inverse modeling technique used to determine an exoplanetary atmosphere's temperature structure and composition from an observed spectrum, is both time-consuming and compute-intensive, requiring complex algorithms that compare thousands to millions of atmospheric models to the observational data to find the most probable values and associated uncertainties for each model parameter. For rocky, terrestrial planets, the retrieved atmospheric composition can give insight into the surface fluxes of gaseous species necessary to maintain the stability of that atmosphere, which may in turn provide insight into the geological and/or biological processes active on the planet. These atmospheres contain many molecules, some of them biosignatures, spectral fingerprints indicative of biological activity, which will become observable with the next generation of telescopes. Runtimes of traditional retrieval models scale with the number of model parameters, so as more molecular species are considered, runtimes can become prohibitively long. Recent advances in machine learning (ML) and computer vision offer new ways to reduce the time to perform a retrieval by orders of magnitude, given a sufficient data set to train with. Here we present an ML-based retrieval framework called Intelligent exoplaNet Atmospheric RetrievAl (INARA) that consists of a Bayesian deep learning model for retrieval and a data set of 3,000,000 synthetic rocky exoplanetary spectra generated using the NASA Planetary Spectrum Generator. Our work represents the first ML retrieval model for rocky, terrestrial exoplanets and the first synthetic data set of terrestrial spectra generated at this scale.",
+    "abs_url": "http://arxiv.org/abs/1811.03390v2",
+    "pdf_url": "https://arxiv.org/pdf/1811.03390v2",
+    "pdf_path": "pdfs/1811.03390v2.pdf",
+    "num_pages": 6,
+    "num_words": 2551
+  },
+  {
+    "doc_id": 72,
+    "id": "2308.12039v1",
+    "title": "Hybrid Retrieval and Multi-stage Text Ranking Solution at TREC 2022 Deep Learning Track",
+    "authors": [
+      "Guangwei Xu",
+      "Yangzhao Zhang",
+      "Longhui Zhang",
+      "Dingkun Long",
+      "Pengjun Xie",
+      "Ruijie Guo"
+    ],
+    "published": "2023-08-23T09:56:59Z",
+    "updated": "2023-08-23T09:56:59Z",
+    "categories": [
+      "cs.IR",
+      "cs.CL"
+    ],
+    "abstract": "Large-scale text retrieval technology has been widely used in various practical business scenarios. This paper presents our systems for the TREC 2022 Deep Learning Track. We explain the hybrid text retrieval and multi-stage text ranking method adopted in our solution. The retrieval stage combined the two structures of traditional sparse retrieval and neural dense retrieval. In the ranking stage, in addition to the full interaction-based ranking model built on large pre-trained language model, we also proposes a lightweight sub-ranking module to further enhance the final text ranking performance. Evaluation results demonstrate the effectiveness of our proposed approach. Our models achieve the 1st and 4th rank on the test set of passage ranking and document ranking respectively.",
+    "abs_url": "http://arxiv.org/abs/2308.12039v1",
+    "pdf_url": "https://arxiv.org/pdf/2308.12039v1",
+    "pdf_path": "pdfs/2308.12039v1.pdf",
+    "num_pages": 5,
+    "num_words": 2090
+  },
+  {
+    "doc_id": 73,
+    "id": "2006.12567v2",
+    "title": "A Survey on Deep Learning for Localization and Mapping: Towards the Age of Spatial Machine Intelligence",
+    "authors": [
+      "Changhao Chen",
+      "Bing Wang",
+      "Chris Xiaoxuan Lu",
+      "Niki Trigoni",
+      "Andrew Markham"
+    ],
+    "published": "2020-06-22T19:01:21Z",
+    "updated": "2020-06-29T18:58:07Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO",
+      "eess.IV"
+    ],
+    "abstract": "Deep learning based localization and mapping has recently attracted significant attention. Instead of creating hand-designed algorithms through exploitation of physical models or geometric theories, deep learning based solutions provide an alternative to solve the problem in a data-driven way. Benefiting from ever-increasing volumes of data and computational power, these methods are fast evolving into a new area that offers accurate and robust systems to track motion and estimate scenes and their structure for real-world applications. In this work, we provide a comprehensive survey, and propose a new taxonomy for localization and mapping using deep learning. We also discuss the limitations of current models, and indicate possible future directions. A wide range of topics are covered, from learning odometry estimation, mapping, to global localization and simultaneous localization and mapping (SLAM). We revisit the problem of perceiving self-motion and scene understanding with on-board sensors, and show how to solve it by integrating these modules into a prospective spatial machine intelligence system (SMIS). It is our hope that this work can connect emerging works from robotics, computer vision and machine learning communities, and serve as a guide for future researchers to apply deep learning to tackle localization and mapping problems.",
+    "abs_url": "http://arxiv.org/abs/2006.12567v2",
+    "pdf_url": "https://arxiv.org/pdf/2006.12567v2",
+    "pdf_path": "pdfs/2006.12567v2.pdf",
+    "num_pages": 26,
+    "num_words": 23256
+  },
+  {
+    "doc_id": 74,
+    "id": "1812.06175v3",
+    "title": "Can Deep Learning Predict Risky Retail Investors? A Case Study in Financial Risk Behavior Forecasting",
+    "authors": [
+      "Yaodong Yang",
+      "Alisa Kolesnikova",
+      "Stefan Lessmann",
+      "Tiejun Ma",
+      "Ming-Chien Sung",
+      "Johnnie E. V. Johnson"
+    ],
+    "published": "2018-12-14T21:31:41Z",
+    "updated": "2019-11-17T22:59:23Z",
+    "categories": [
+      "q-fin.RM",
+      "cs.LG",
+      "stat.AP"
+    ],
+    "abstract": "The paper examines the potential of deep learning to support decisions in financial risk management. We develop a deep learning model for predicting whether individual spread traders secure profits from future trades. This task embodies typical modeling challenges faced in risk and behavior forecasting. Conventional machine learning requires data that is representative of the feature-target relationship and relies on the often costly development, maintenance, and revision of handcrafted features. Consequently, modeling highly variable, heterogeneous patterns such as trader behavior is challenging. Deep learning promises a remedy. Learning hierarchical distributed representations of the data in an automatic manner (e.g. risk taking behavior), it uncovers generative features that determine the target (e.g., trader's profitability), avoids manual feature engineering, and is more robust toward change (e.g. dynamic market conditions). The results of employing a deep network for operational risk forecasting confirm the feature learning capability of deep learning, provide guidance on designing a suitable network architecture and demonstrate the superiority of deep learning over machine learning and rule-based benchmarks.",
+    "abs_url": "http://arxiv.org/abs/1812.06175v3",
+    "pdf_url": "https://arxiv.org/pdf/1812.06175v3",
+    "pdf_path": "pdfs/1812.06175v3.pdf",
+    "num_pages": 35,
+    "num_words": 16993
+  },
+  {
+    "doc_id": 75,
+    "id": "2003.01916v2",
+    "title": "Optimal Deep Learning for Robot Touch",
+    "authors": [
+      "Nathan F. Lepora",
+      "John Lloyd"
+    ],
+    "published": "2020-03-04T06:55:19Z",
+    "updated": "2020-03-28T08:02:57Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "This article illustrates the application of deep learning to robot touch by considering a basic yet fundamental capability: estimating the relative pose of part of an object in contact with a tactile sensor. We begin by surveying deep learning applied to tactile robotics, focussing on optical tactile sensors, which help bridge from deep learning for vision to touch. We then show how deep learning can be used to train accurate pose models of 3D surfaces and edges that are insensitive to nuisance variables such as motion-dependent shear. This involves including representative motions as unlabelled perturbations of the training data and using Bayesian optimization of the network and training hyperparameters to find the most accurate models. Accurate estimation of pose from touch will enable robots to safely and precisely control their physical interactions, underlying a wide range of object exploration and manipulation tasks.",
+    "abs_url": "http://arxiv.org/abs/2003.01916v2",
+    "pdf_url": "https://arxiv.org/pdf/2003.01916v2",
+    "pdf_path": "pdfs/2003.01916v2.pdf",
+    "num_pages": 10,
+    "num_words": 6727
+  },
+  {
+    "doc_id": 76,
+    "id": "2009.08525v1",
+    "title": "Deep Learning & Software Engineering: State of Research and Future Directions",
+    "authors": [
+      "Prem Devanbu",
+      "Matthew Dwyer",
+      "Sebastian Elbaum",
+      "Michael Lowry",
+      "Kevin Moran",
+      "Denys Poshyvanyk",
+      "Baishakhi Ray",
+      "Rishabh Singh",
+      "Xiangyu Zhang"
+    ],
+    "published": "2020-09-17T20:46:08Z",
+    "updated": "2020-09-17T20:46:08Z",
+    "categories": [
+      "cs.SE",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Given the current transformative potential of research that sits at the intersection of Deep Learning (DL) and Software Engineering (SE), an NSF-sponsored community workshop was conducted in co-location with the 34th IEEE/ACM International Conference on Automated Software Engineering (ASE'19) in San Diego, California. The goal of this workshop was to outline high priority areas for cross-cutting research. While a multitude of exciting directions for future work were identified, this report provides a general summary of the research areas representing the areas of highest priority which were discussed at the workshop. The intent of this report is to serve as a potential roadmap to guide future work that sits at the intersection of SE & DL.",
+    "abs_url": "http://arxiv.org/abs/2009.08525v1",
+    "pdf_url": "https://arxiv.org/pdf/2009.08525v1",
+    "pdf_path": "pdfs/2009.08525v1.pdf",
+    "num_pages": 37,
+    "num_words": 17121
+  },
+  {
+    "doc_id": 77,
+    "id": "2103.01006v4",
+    "title": "GaNDLF: A Generally Nuanced Deep Learning Framework for Scalable End-to-End Clinical Workflows in Medical Imaging",
+    "authors": [
+      "Sarthak Pati",
+      "Siddhesh P. Thakur",
+      "İbrahim Ethem Hamamcı",
+      "Ujjwal Baid",
+      "Bhakti Baheti",
+      "Megh Bhalerao",
+      "Orhun Güley",
+      "Sofia Mouchtaris",
+      "David Lang",
+      "Spyridon Thermos",
+      "Karol Gotkowski",
+      "Camila González",
+      "Caleb Grenko",
+      "Alexander Getka",
+      "Brandon Edwards",
+      "Micah Sheller",
+      "Junwen Wu",
+      "Deepthi Karkada",
+      "Ravi Panchumarthy",
+      "Vinayak Ahluwalia",
+      "Chunrui Zou",
+      "Vishnu Bashyam",
+      "Yuemeng Li",
+      "Babak Haghighi",
+      "Rhea Chitalia",
+      "Shahira Abousamra",
+      "Tahsin M. Kurc",
+      "Aimilia Gastounioti",
+      "Sezgin Er",
+      "Mark Bergman",
+      "Joel H. Saltz",
+      "Yong Fan",
+      "Prashant Shah",
+      "Anirban Mukhopadhyay",
+      "Sotirios A. Tsaftaris",
+      "Bjoern Menze",
+      "Christos Davatzikos",
+      "Despina Kontos",
+      "Alexandros Karargyris",
+      "Renato Umeton",
+      "Peter Mattson",
+      "Spyridon Bakas"
+    ],
+    "published": "2021-02-26T02:24:52Z",
+    "updated": "2023-05-16T12:49:04Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Deep Learning (DL) has the potential to optimize machine learning in both the scientific and clinical communities. However, greater expertise is required to develop DL algorithms, and the variability of implementations hinders their reproducibility, translation, and deployment. Here we present the community-driven Generally Nuanced Deep Learning Framework (GaNDLF), with the goal of lowering these barriers. GaNDLF makes the mechanism of DL development, training, and inference more stable, reproducible, interpretable, and scalable, without requiring an extensive technical background. GaNDLF aims to provide an end-to-end solution for all DL-related tasks in computational precision medicine. We demonstrate the ability of GaNDLF to analyze both radiology and histology images, with built-in support for k-fold cross-validation, data augmentation, multiple modalities and output classes. Our quantitative performance evaluation on numerous use cases, anatomies, and computational tasks supports GaNDLF as a robust application framework for deployment in clinical workflows.",
+    "abs_url": "http://arxiv.org/abs/2103.01006v4",
+    "pdf_url": "https://arxiv.org/pdf/2103.01006v4",
+    "pdf_path": "pdfs/2103.01006v4.pdf",
+    "num_pages": 17,
+    "num_words": 17204
+  },
+  {
+    "doc_id": 78,
+    "id": "2501.06564v1",
+    "title": "Natural Language Processing and Deep Learning Models to Classify Phase of Flight in Aviation Safety Occurrences",
+    "authors": [
+      "Aziida Nanyonga",
+      "Hassan Wasswa",
+      "Oleksandra Molloy",
+      "Ugur Turhan",
+      "Graham Wild"
+    ],
+    "published": "2025-01-11T15:02:49Z",
+    "updated": "2025-01-11T15:02:49Z",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "abstract": "The air transport system recognizes the criticality of safety, as even minor anomalies can have severe consequences. Reporting accidents and incidents play a vital role in identifying their causes and proposing safety recommendations. However, the narratives describing pre-accident events are presented in unstructured text that is not easily understood by computer systems. Classifying and categorizing safety occurrences based on these narratives can support informed decision-making by aviation industry stakeholders. In this study, researchers applied natural language processing (NLP) and artificial intelligence (AI) models to process text narratives to classify the flight phases of safety occurrences. The classification performance of two deep learning models, ResNet and sRNN was evaluated, using an initial dataset of 27,000 safety occurrence reports from the NTSB. The results demonstrated good performance, with both models achieving an accuracy exceeding 68%, well above the random guess rate of 14% for a seven-class classification problem. The models also exhibited high precision, recall, and F1 scores. The sRNN model greatly outperformed the simplified ResNet model architecture used in this study. These findings indicate that NLP and deep learning models can infer the flight phase from raw text narratives, enabling effective analysis of safety occurrences.",
+    "abs_url": "http://arxiv.org/abs/2501.06564v1",
+    "pdf_url": "https://arxiv.org/pdf/2501.06564v1",
+    "pdf_path": "pdfs/2501.06564v1.pdf",
+    "num_pages": 6,
+    "num_words": 4974
+  },
+  {
+    "doc_id": 79,
+    "id": "2411.11863v1",
+    "title": "Longitudinal Wrist PPG Analysis for Reliable Hypertension Risk Screening Using Deep Learning",
+    "authors": [
+      "Hui Lin",
+      "Jiyang Li",
+      "Ramy Hussein",
+      "Xin Sui",
+      "Xiaoyu Li",
+      "Guangpu Zhu",
+      "Aggelos K. Katsaggelos",
+      "Zijing Zeng",
+      "Yelei Li"
+    ],
+    "published": "2024-11-02T20:42:20Z",
+    "updated": "2024-11-02T20:42:20Z",
+    "categories": [
+      "eess.SP",
+      "cs.LG"
+    ],
+    "abstract": "Hypertension is a leading risk factor for cardiovascular diseases. Traditional blood pressure monitoring methods are cumbersome and inadequate for continuous tracking, prompting the development of PPG-based cuffless blood pressure monitoring wearables. This study leverages deep learning models, including ResNet and Transformer, to analyze wrist PPG data collected with a smartwatch for efficient hypertension risk screening, eliminating the need for handcrafted PPG features. Using the Home Blood Pressure Monitoring (HBPM) longitudinal dataset of 448 subjects and five-fold cross-validation, our model was trained on over 68k spot-check instances from 358 subjects and tested on real-world continuous recordings of 90 subjects. The compact ResNet model with 0.124M parameters performed significantly better than traditional machine learning methods, demonstrating its effectiveness in distinguishing between healthy and abnormal cases in real-world scenarios.",
+    "abs_url": "http://arxiv.org/abs/2411.11863v1",
+    "pdf_url": "https://arxiv.org/pdf/2411.11863v1",
+    "pdf_path": "pdfs/2411.11863v1.pdf",
+    "num_pages": 5,
+    "num_words": 3086
+  },
+  {
+    "doc_id": 80,
+    "id": "2012.02775v1",
+    "title": "Representation Based Complexity Measures for Predicting Generalization in Deep Learning",
+    "authors": [
+      "Parth Natekar",
+      "Manik Sharma"
+    ],
+    "published": "2020-12-04T18:53:44Z",
+    "updated": "2020-12-04T18:53:44Z",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "abstract": "Deep Neural Networks can generalize despite being significantly overparametrized. Recent research has tried to examine this phenomenon from various view points and to provide bounds on the generalization error or measures predictive of the generalization gap based on these viewpoints, such as norm-based, PAC-Bayes based, and margin-based analysis. In this work, we provide an interpretation of generalization from the perspective of quality of internal representations of deep neural networks, based on neuroscientific theories of how the human visual system creates invariant and untangled object representations. Instead of providing theoretical bounds, we demonstrate practical complexity measures which can be computed ad-hoc to uncover generalization behaviour in deep models. We also provide a detailed description of our solution that won the NeurIPS competition on Predicting Generalization in Deep Learning held at NeurIPS 2020. An implementation of our solution is available at https://github.com/parthnatekar/pgdl.",
+    "abs_url": "http://arxiv.org/abs/2012.02775v1",
+    "pdf_url": "https://arxiv.org/pdf/2012.02775v1",
+    "pdf_path": "pdfs/2012.02775v1.pdf",
+    "num_pages": 11,
+    "num_words": 5696
+  },
+  {
+    "doc_id": 81,
+    "id": "2009.10679v1",
+    "title": "An embedded deep learning system for augmented reality in firefighting applications",
+    "authors": [
+      "Manish Bhattarai",
+      "Aura Rose Jensen-Curtis",
+      "Manel MartíNez-Ramón"
+    ],
+    "published": "2020-09-22T16:55:44Z",
+    "updated": "2020-09-22T16:55:44Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Firefighting is a dynamic activity, in which numerous operations occur simultaneously. Maintaining situational awareness (i.e., knowledge of current conditions and activities at the scene) is critical to the accurate decision-making necessary for the safe and successful navigation of a fire environment by firefighters. Conversely, the disorientation caused by hazards such as smoke and extreme heat can lead to injury or even fatality. This research implements recent advancements in technology such as deep learning, point cloud and thermal imaging, and augmented reality platforms to improve a firefighter's situational awareness and scene navigation through improved interpretation of that scene. We have designed and built a prototype embedded system that can leverage data streamed from cameras built into a firefighter's personal protective equipment (PPE) to capture thermal, RGB color, and depth imagery and then deploy already developed deep learning models to analyze the input data in real time. The embedded system analyzes and returns the processed images via wireless streaming, where they can be viewed remotely and relayed back to the firefighter using an augmented reality platform that visualizes the results of the analyzed inputs and draws the firefighter's attention to objects of interest, such as doors and windows otherwise invisible through smoke and flames.",
+    "abs_url": "http://arxiv.org/abs/2009.10679v1",
+    "pdf_url": "https://arxiv.org/pdf/2009.10679v1",
+    "pdf_path": "pdfs/2009.10679v1.pdf",
+    "num_pages": 7,
+    "num_words": 4305
+  },
+  {
+    "doc_id": 82,
+    "id": "1903.03040v2",
+    "title": "Deep learning observables in computational fluid dynamics",
+    "authors": [
+      "Kjetil O. Lye",
+      "Siddhartha Mishra",
+      "Deep Ray"
+    ],
+    "published": "2019-03-07T16:57:52Z",
+    "updated": "2019-12-16T09:31:28Z",
+    "categories": [
+      "physics.comp-ph",
+      "cs.LG",
+      "math.NA",
+      "physics.flu-dyn",
+      "stat.ML"
+    ],
+    "abstract": "Many large scale problems in computational fluid dynamics such as uncertainty quantification, Bayesian inversion, data assimilation and PDE constrained optimization are considered very challenging computationally as they require a large number of expensive (forward) numerical solutions of the corresponding PDEs. We propose a machine learning algorithm, based on deep artificial neural networks, that predicts the underlying \\emph{input parameters to observable} map from a few training samples (computed realizations of this map). By a judicious combination of theoretical arguments and empirical observations, we find suitable network architectures and training hyperparameters that result in robust and efficient neural network approximations of the parameters to observable map. Numerical experiments are presented to demonstrate low prediction errors for the trained network networks, even when the network has been trained with a few samples, at a computational cost which is several orders of magnitude lower than the underlying PDE solver. Moreover, we combine the proposed deep learning algorithm with Monte Carlo (MC) and Quasi-Monte Carlo (QMC) methods to efficiently compute uncertainty propagation for nonlinear PDEs. Under the assumption that the underlying neural networks generalize well, we prove that the deep learning MC and QMC algorithms are guaranteed to be faster than the baseline (quasi-) Monte Carlo methods. Numerical experiments demonstrating one to two orders of magnitude speed up over baseline QMC and MC algorithms, for the intricate problem of computing probability distributions of the observable, are also presented.",
+    "abs_url": "http://arxiv.org/abs/1903.03040v2",
+    "pdf_url": "https://arxiv.org/pdf/1903.03040v2",
+    "pdf_path": "pdfs/1903.03040v2.pdf",
+    "num_pages": 33,
+    "num_words": 15831
+  },
+  {
+    "doc_id": 83,
+    "id": "1708.07469v5",
+    "title": "DGM: A deep learning algorithm for solving partial differential equations",
+    "authors": [
+      "Justin Sirignano",
+      "Konstantinos Spiliopoulos"
+    ],
+    "published": "2017-08-24T15:50:24Z",
+    "updated": "2018-09-05T19:39:17Z",
+    "categories": [
+      "q-fin.MF",
+      "math.NA",
+      "q-fin.CP",
+      "stat.ML"
+    ],
+    "abstract": "High-dimensional PDEs have been a longstanding computational challenge. We propose to solve high-dimensional PDEs by approximating the solution with a deep neural network which is trained to satisfy the differential operator, initial condition, and boundary conditions. Our algorithm is meshfree, which is key since meshes become infeasible in higher dimensions. Instead of forming a mesh, the neural network is trained on batches of randomly sampled time and space points. The algorithm is tested on a class of high-dimensional free boundary PDEs, which we are able to accurately solve in up to $200$ dimensions. The algorithm is also tested on a high-dimensional Hamilton-Jacobi-Bellman PDE and Burgers' equation. The deep learning algorithm approximates the general solution to the Burgers' equation for a continuum of different boundary conditions and physical conditions (which can be viewed as a high-dimensional space). We call the algorithm a \"Deep Galerkin Method (DGM)\" since it is similar in spirit to Galerkin methods, with the solution approximated by a neural network instead of a linear combination of basis functions. In addition, we prove a theorem regarding the approximation power of neural networks for a class of quasilinear parabolic PDEs.",
+    "abs_url": "http://arxiv.org/abs/1708.07469v5",
+    "pdf_url": "https://arxiv.org/pdf/1708.07469v5",
+    "pdf_path": "pdfs/1708.07469v5.pdf",
+    "num_pages": 31,
+    "num_words": 15100
+  },
+  {
+    "doc_id": 84,
+    "id": "1705.03071v1",
+    "title": "Geometry of Optimization and Implicit Regularization in Deep Learning",
+    "authors": [
+      "Behnam Neyshabur",
+      "Ryota Tomioka",
+      "Ruslan Salakhutdinov",
+      "Nathan Srebro"
+    ],
+    "published": "2017-05-08T20:12:08Z",
+    "updated": "2017-05-08T20:12:08Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "We argue that the optimization plays a crucial role in generalization of deep learning models through implicit regularization. We do this by demonstrating that generalization ability is not controlled by network size but rather by some other implicit control. We then demonstrate how changing the empirical optimization procedure can improve generalization, even if actual optimization quality is not affected. We do so by studying the geometry of the parameter space of deep networks, and devising an optimization algorithm attuned to this geometry.",
+    "abs_url": "http://arxiv.org/abs/1705.03071v1",
+    "pdf_url": "https://arxiv.org/pdf/1705.03071v1",
+    "pdf_path": "pdfs/1705.03071v1.pdf",
+    "num_pages": 13,
+    "num_words": 5924
+  },
+  {
+    "doc_id": 85,
+    "id": "2002.07493v1",
+    "title": "MapLUR: Exploring a new Paradigm for Estimating Air Pollution using Deep Learning on Map Images",
+    "authors": [
+      "Michael Steininger",
+      "Konstantin Kobs",
+      "Albin Zehe",
+      "Florian Lautenschlager",
+      "Martin Becker",
+      "Andreas Hotho"
+    ],
+    "published": "2020-02-18T11:21:55Z",
+    "updated": "2020-02-18T11:21:55Z",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "eess.IV",
+      "stat.ML"
+    ],
+    "abstract": "Land-use regression (LUR) models are important for the assessment of air pollution concentrations in areas without measurement stations. While many such models exist, they often use manually constructed features based on restricted, locally available data. Thus, they are typically hard to reproduce and challenging to adapt to areas beyond those they have been developed for. In this paper, we advocate a paradigm shift for LUR models: We propose the Data-driven, Open, Global (DOG) paradigm that entails models based on purely data-driven approaches using only openly and globally available data. Progress within this paradigm will alleviate the need for experts to adapt models to the local characteristics of the available data sources and thus facilitate the generalizability of air pollution models to new areas on a global scale. In order to illustrate the feasibility of the DOG paradigm for LUR, we introduce a deep learning model called MapLUR. It is based on a convolutional neural network architecture and is trained exclusively on globally and openly available map data without requiring manual feature engineering. We compare our model to state-of-the-art baselines like linear regression, random forests and multi-layer perceptrons using a large data set of modeled $\\text{NO}_2$ concentrations in Central London. Our results show that MapLUR significantly outperforms these approaches even though they are provided with manually tailored features. Furthermore, we illustrate that the automatic feature extraction inherent to models based on the DOG paradigm can learn features that are readily interpretable and closely resemble those commonly used in traditional LUR approaches.",
+    "abs_url": "http://arxiv.org/abs/2002.07493v1",
+    "pdf_url": "https://arxiv.org/pdf/2002.07493v1",
+    "pdf_path": "pdfs/2002.07493v1.pdf",
+    "num_pages": 24,
+    "num_words": 12667
+  },
+  {
+    "doc_id": 86,
+    "id": "1712.04371v2",
+    "title": "Music Generation by Deep Learning - Challenges and Directions",
+    "authors": [
+      "Jean-Pierre Briot",
+      "François Pachet"
+    ],
+    "published": "2017-12-09T14:57:47Z",
+    "updated": "2018-09-30T15:06:19Z",
+    "categories": [
+      "cs.SD",
+      "cs.LG",
+      "eess.AS"
+    ],
+    "abstract": "In addition to traditional tasks such as prediction, classification and translation, deep learning is receiving growing attention as an approach for music generation, as witnessed by recent research groups such as Magenta at Google and CTRL (Creator Technology Research Lab) at Spotify. The motivation is in using the capacity of deep learning architectures and training techniques to automatically learn musical styles from arbitrary musical corpora and then to generate samples from the estimated distribution. However, a direct application of deep learning to generate content rapidly reaches limits as the generated content tends to mimic the training set without exhibiting true creativity. Moreover, deep learning architectures do not offer direct ways for controlling generation (e.g., imposing some tonality or other arbitrary constraints). Furthermore, deep learning architectures alone are autistic automata which generate music autonomously without human user interaction, far from the objective of interactively assisting musicians to compose and refine music. Issues such as: control, structure, creativity and interactivity are the focus of our analysis. In this paper, we select some limitations of a direct application of deep learning to music generation, analyze why the issues are not fulfilled and how to address them by possible approaches. Various examples of recent systems are cited as examples of promising directions.",
+    "abs_url": "http://arxiv.org/abs/1712.04371v2",
+    "pdf_url": "https://arxiv.org/pdf/1712.04371v2",
+    "pdf_path": "pdfs/1712.04371v2.pdf",
+    "num_pages": 17,
+    "num_words": 7111
+  },
+  {
+    "doc_id": 87,
+    "id": "2003.00559v1",
+    "title": "The Sloop System for Individual Animal Identification with Deep Learning",
+    "authors": [
+      "Kshitij Bakliwal",
+      "Sai Ravela"
+    ],
+    "published": "2020-03-01T19:08:06Z",
+    "updated": "2020-03-01T19:08:06Z",
+    "categories": [
+      "cs.CV",
+      "cs.IR"
+    ],
+    "abstract": "The MIT Sloop system indexes and retrieves photographs from databases of non-stationary animal population distributions. To do this, it adaptively represents and matches generic visual feature representations using sparse relevance feedback from experts and crowds. Here, we describe the Sloop system and its application, then compare its approach to a standard deep learning formulation. We then show that priming with amplitude and deformation features requires very shallow networks to produce superior recognition results. Results suggest that relevance feedback, which enables Sloop's high-recall performance may also be essential for deep learning approaches to individual identification to deliver comparable results.",
+    "abs_url": "http://arxiv.org/abs/2003.00559v1",
+    "pdf_url": "https://arxiv.org/pdf/2003.00559v1",
+    "pdf_path": "pdfs/2003.00559v1.pdf",
+    "num_pages": 4,
+    "num_words": 2698
+  },
+  {
+    "doc_id": 88,
+    "id": "1811.00576v3",
+    "title": "Connections between physics, mathematics and deep learning",
+    "authors": [
+      "Jean Thierry-Mieg"
+    ],
+    "published": "2018-11-01T18:21:42Z",
+    "updated": "2019-08-25T14:30:52Z",
+    "categories": [
+      "cs.LG",
+      "hep-th",
+      "stat.ML"
+    ],
+    "abstract": "Starting from the Fermat's principle of least action, which governs classical and quantum mechanics and from the theory of exterior differential forms, which governs the geometry of curved manifolds, we show how to derive the equations governing neural networks in an intrinsic, coordinate invariant way, where the loss function plays the role of the Hamiltonian. To be covariant, these equations imply a layer metric which is instrumental in pretraining and explains the role of conjugation when using complex numbers. The differential formalism also clarifies the relation of the gradient descent optimizer with Aristotelian and Newtonian mechanics and why large learning steps break the logic of the linearization procedure. We hope that this formal presentation of the differential geometry of neural networks will encourage some physicists to dive into deep learning, and reciprocally, that the specialists of deep learning will better appreciate the close interconnection of their subject with the foundations of classical and quantum field theory.",
+    "abs_url": "http://arxiv.org/abs/1811.00576v3",
+    "pdf_url": "https://arxiv.org/pdf/1811.00576v3",
+    "pdf_path": "pdfs/1811.00576v3.pdf",
+    "num_pages": 19,
+    "num_words": 7473
+  },
+  {
+    "doc_id": 89,
+    "id": "2004.03357v2",
+    "title": "Deep learning approaches in food recognition",
+    "authors": [
+      "Chairi Kiourt",
+      "George Pavlidis",
+      "Stella Markantonatou"
+    ],
+    "published": "2020-04-04T20:22:16Z",
+    "updated": "2020-04-08T08:44:48Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "eess.IV"
+    ],
+    "abstract": "Automatic image-based food recognition is a particularly challenging task. Traditional image analysis approaches have achieved low classification accuracy in the past, whereas deep learning approaches enabled the identification of food types and their ingredients. The contents of food dishes are typically deformable objects, usually including complex semantics, which makes the task of defining their structure very difficult. Deep learning methods have already shown very promising results in such challenges, so this chapter focuses on the presentation of some popular approaches and techniques applied in image-based food recognition. The three main lines of solutions, namely the design from scratch, the transfer learning and the platform-based approaches, are outlined, particularly for the task at hand, and are tested and compared to reveal the inherent strengths and weaknesses. The chapter is complemented with basic background material, a section devoted to the relevant datasets that are crucial in light of the empirical approaches adopted, and some concluding remarks that underline the future directions.",
+    "abs_url": "http://arxiv.org/abs/2004.03357v2",
+    "pdf_url": "https://arxiv.org/pdf/2004.03357v2",
+    "pdf_path": "pdfs/2004.03357v2.pdf",
+    "num_pages": 26,
+    "num_words": 10907
+  },
+  {
+    "doc_id": 90,
+    "id": "2306.11113v2",
+    "title": "Learn to Accumulate Evidence from All Training Samples: Theory and Practice",
+    "authors": [
+      "Deep Pandey",
+      "Qi Yu"
+    ],
+    "published": "2023-06-19T18:27:12Z",
+    "updated": "2023-06-24T17:45:51Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "Evidential deep learning, built upon belief theory and subjective logic, offers a principled and computationally efficient way to turn a deterministic neural network uncertainty-aware. The resultant evidential models can quantify fine-grained uncertainty using the learned evidence. To ensure theoretically sound evidential models, the evidence needs to be non-negative, which requires special activation functions for model training and inference. This constraint often leads to inferior predictive performance compared to standard softmax models, making it challenging to extend them to many large-scale datasets. To unveil the real cause of this undesired behavior, we theoretically investigate evidential models and identify a fundamental limitation that explains the inferior performance: existing evidential activation functions create zero evidence regions, which prevent the model to learn from training samples falling into such regions. A deeper analysis of evidential activation functions based on our theoretical underpinning inspires the design of a novel regularizer that effectively alleviates this fundamental limitation. Extensive experiments over many challenging real-world datasets and settings confirm our theoretical findings and demonstrate the effectiveness of our proposed approach.",
+    "abs_url": "http://arxiv.org/abs/2306.11113v2",
+    "pdf_url": "https://arxiv.org/pdf/2306.11113v2",
+    "pdf_path": "pdfs/2306.11113v2.pdf",
+    "num_pages": 27,
+    "num_words": 15101
+  },
+  {
+    "doc_id": 91,
+    "id": "2207.07859v3",
+    "title": "SenseFi: A Library and Benchmark on Deep-Learning-Empowered WiFi Human Sensing",
+    "authors": [
+      "Jianfei Yang",
+      "Xinyan Chen",
+      "Dazhuo Wang",
+      "Han Zou",
+      "Chris Xiaoxuan Lu",
+      "Sumei Sun",
+      "Lihua Xie"
+    ],
+    "published": "2022-07-16T07:23:45Z",
+    "updated": "2023-02-17T06:11:04Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "eess.SP"
+    ],
+    "abstract": "WiFi sensing has been evolving rapidly in recent years. Empowered by propagation models and deep learning methods, many challenging applications are realized such as WiFi-based human activity recognition and gesture recognition. However, in contrast to deep learning for visual recognition and natural language processing, no sufficiently comprehensive public benchmark exists. In this paper, we review the recent progress on deep learning enabled WiFi sensing, and then propose a benchmark, SenseFi, to study the effectiveness of various deep learning models for WiFi sensing. These advanced models are compared in terms of distinct sensing tasks, WiFi platforms, recognition accuracy, model size, computational complexity, feature transferability, and adaptability of unsupervised learning. It is also regarded as a tutorial for deep learning based WiFi sensing, starting from CSI hardware platform to sensing algorithms. The extensive experiments provide us with experiences in deep model design, learning strategy skills and training techniques for real-world applications. To the best of our knowledge, this is the first benchmark with an open-source library for deep learning in WiFi sensing research. The benchmark codes are available at https://github.com/xyanchen/WiFi-CSI-Sensing-Benchmark.",
+    "abs_url": "http://arxiv.org/abs/2207.07859v3",
+    "pdf_url": "https://arxiv.org/pdf/2207.07859v3",
+    "pdf_path": "pdfs/2207.07859v3.pdf",
+    "num_pages": 15,
+    "num_words": 13318
+  },
+  {
+    "doc_id": 92,
+    "id": "2409.12034v2",
+    "title": "Multi-Sensor Deep Learning for Glacier Mapping",
+    "authors": [
+      "Codruţ-Andrei Diaconu",
+      "Konrad Heidler",
+      "Jonathan L. Bamber",
+      "Harry Zekollari"
+    ],
+    "published": "2024-09-18T14:51:36Z",
+    "updated": "2025-01-31T12:31:55Z",
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ],
+    "abstract": "The more than 200,000 glaciers outside the ice sheets play a crucial role in our society by influencing sea-level rise, water resource management, natural hazards, biodiversity, and tourism. However, only a fraction of these glaciers benefit from consistent and detailed in-situ observations that allow for assessing their status and changes over time. This limitation can, in part, be overcome by relying on satellite-based Earth Observation techniques. Satellite-based glacier mapping applications have historically mainly relied on manual and semi-automatic detection methods, while recently, a fast and notable transition to deep learning techniques has started. This chapter reviews how combining multi-sensor remote sensing data and deep learning allows us to better delineate (i.e. map) glaciers and detect their temporal changes. We explain how relying on deep learning multi-sensor frameworks to map glaciers benefits from the extensive availability of regional and global glacier inventories. We also analyse the rationale behind glacier mapping, the benefits of deep learning methodologies, and the inherent challenges in integrating multi-sensor earth observation data with deep learning algorithms. While our review aims to provide a broad overview of glacier mapping efforts, we highlight a few setups where deep learning multi-sensor remote sensing applications have a considerable potential added value. This includes applications for debris-covered and rock glaciers that are visually difficult to distinguish from surroundings and for calving glaciers that are in contact with the ocean. These specific cases are illustrated through a series of visual imageries, highlighting some significant advantages and challenges when detecting glacier changes, including dealing with seasonal snow cover, changing debris coverage, and distinguishing glacier fronts from the surrounding sea ice.",
+    "abs_url": "http://arxiv.org/abs/2409.12034v2",
+    "pdf_url": "https://arxiv.org/pdf/2409.12034v2",
+    "pdf_path": "pdfs/2409.12034v2.pdf",
+    "num_pages": 34,
+    "num_words": 19637
+  },
+  {
+    "doc_id": 93,
+    "id": "2302.10473v6",
+    "title": "Oriented object detection in optical remote sensing images using deep learning: a survey",
+    "authors": [
+      "Kun Wang",
+      "Zi Wang",
+      "Zhang Li",
+      "Ang Su",
+      "Xichao Teng",
+      "Erting Pan",
+      "Minhao Liu",
+      "Qifeng Yu"
+    ],
+    "published": "2023-02-21T06:31:53Z",
+    "updated": "2025-08-22T06:23:54Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Oriented object detection is a fundamental yet challenging task in remote sensing (RS), aiming to locate and classify objects with arbitrary orientations. Recent advancements in deep learning have significantly enhanced the capabilities of oriented object detection methods. Given the rapid development of this field, a comprehensive survey of the recent advances in oriented object detection is presented in this paper. Specifically, we begin by tracing the technical evolution from horizontal object detection to oriented object detection and highlighting the specific related challenges, including feature misalignment, spatial misalignment, oriented bounding box (OBB) regression problems, and common issues encountered in RS. Subsequently, we further categorize the existing methods into detection frameworks, OBB regression techniques, feature representation approaches, and solutions to common issues and provide an in-depth discussion of how these methods address the above challenges. In addition, we cover several publicly available datasets and evaluation protocols. Furthermore, we provide a comprehensive comparison and analysis involving the state-of-the-art methods. Toward the end of this paper, we identify several future directions for oriented object detection research.",
+    "abs_url": "http://arxiv.org/abs/2302.10473v6",
+    "pdf_url": "https://arxiv.org/pdf/2302.10473v6",
+    "pdf_path": "pdfs/2302.10473v6.pdf",
+    "num_pages": 61,
+    "num_words": 32114
+  },
+  {
+    "doc_id": 94,
+    "id": "1809.03322v1",
+    "title": "Guiding the Creation of Deep Learning-based Object Detectors",
+    "authors": [
+      "Ángela Casado",
+      "Jónathan Heras"
+    ],
+    "published": "2018-09-06T07:07:12Z",
+    "updated": "2018-09-06T07:07:12Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "abstract": "Object detection is a computer vision field that has applications in several contexts ranging from biomedicine and agriculture to security. In the last years, several deep learning techniques have greatly improved object detection models. Among those techniques, we can highlight the YOLO approach, that allows the construction of accurate models that can be employed in real-time applications. However, as most deep learning techniques, YOLO has a steep learning curve and creating models using this approach might be challenging for non-expert users. In this work, we tackle this problem by constructing a suite of Jupyter notebooks that democratizes the construction of object detection models using YOLO. The suitability of our approach has been proven with a dataset of stomata images where we have achieved a mAP of 90.91%.",
+    "abs_url": "http://arxiv.org/abs/1809.03322v1",
+    "pdf_url": "https://arxiv.org/pdf/1809.03322v1",
+    "pdf_path": "pdfs/1809.03322v1.pdf",
+    "num_pages": 6,
+    "num_words": 4713
+  },
+  {
+    "doc_id": 95,
+    "id": "1402.4735v2",
+    "title": "Searching for Exotic Particles in High-Energy Physics with Deep Learning",
+    "authors": [
+      "Pierre Baldi",
+      "Peter Sadowski",
+      "Daniel Whiteson"
+    ],
+    "published": "2014-02-19T17:20:08Z",
+    "updated": "2014-06-05T16:59:45Z",
+    "categories": [
+      "hep-ph",
+      "hep-ex"
+    ],
+    "abstract": "Collisions at high-energy particle colliders are a traditionally fruitful source of exotic particle discoveries. Finding these rare particles requires solving difficult signal-versus-background classification problems, hence machine learning approaches are often used. Standard approaches have relied on `shallow' machine learning models that have a limited capacity to learn complex non-linear functions of the inputs, and rely on a pain-staking search through manually constructed non-linear features. Progress on this problem has slowed, as a variety of techniques have shown equivalent performance. Recent advances in the field of deep learning make it possible to learn more complex functions and better discriminate between signal and background classes. Using benchmark datasets, we show that deep learning methods need no manually constructed inputs and yet improve the classification metric by as much as 8\\% over the best current approaches. This demonstrates that deep learning approaches can improve the power of collider searches for exotic particles.",
+    "abs_url": "http://arxiv.org/abs/1402.4735v2",
+    "pdf_url": "https://arxiv.org/pdf/1402.4735v2",
+    "pdf_path": "pdfs/1402.4735v2.pdf",
+    "num_pages": 14,
+    "num_words": 6750
+  },
+  {
+    "doc_id": 96,
+    "id": "2210.12385v2",
+    "title": "Deep Learning in Single-Cell Analysis",
+    "authors": [
+      "Dylan Molho",
+      "Jiayuan Ding",
+      "Zhaoheng Li",
+      "Hongzhi Wen",
+      "Wenzhuo Tang",
+      "Yixin Wang",
+      "Julian Venegas",
+      "Wei Jin",
+      "Renming Liu",
+      "Runze Su",
+      "Patrick Danaher",
+      "Robert Yang",
+      "Yu Leo Lei",
+      "Yuying Xie",
+      "Jiliang Tang"
+    ],
+    "published": "2022-10-22T08:26:41Z",
+    "updated": "2022-11-05T18:40:04Z",
+    "categories": [
+      "q-bio.QM",
+      "cs.AI"
+    ],
+    "abstract": "Single-cell technologies are revolutionizing the entire field of biology. The large volumes of data generated by single-cell technologies are high-dimensional, sparse, heterogeneous, and have complicated dependency structures, making analyses using conventional machine learning approaches challenging and impractical. In tackling these challenges, deep learning often demonstrates superior performance compared to traditional machine learning methods. In this work, we give a comprehensive survey on deep learning in single-cell analysis. We first introduce background on single-cell technologies and their development, as well as fundamental concepts of deep learning including the most popular deep architectures. We present an overview of the single-cell analytic pipeline pursued in research applications while noting divergences due to data sources or specific applications. We then review seven popular tasks spanning through different stages of the single-cell analysis pipeline, including multimodal integration, imputation, clustering, spatial domain identification, cell-type deconvolution, cell segmentation, and cell-type annotation. Under each task, we describe the most recent developments in classical and deep learning methods and discuss their advantages and disadvantages. Deep learning tools and benchmark datasets are also summarized for each task. Finally, we discuss the future directions and the most recent challenges. This survey will serve as a reference for biologists and computer scientists, encouraging collaborations.",
+    "abs_url": "http://arxiv.org/abs/2210.12385v2",
+    "pdf_url": "https://arxiv.org/pdf/2210.12385v2",
+    "pdf_path": "pdfs/2210.12385v2.pdf",
+    "num_pages": 77,
+    "num_words": 34625
+  },
+  {
+    "doc_id": 97,
+    "id": "1904.10353v1",
+    "title": "Read classification using semi-supervised deep learning",
+    "authors": [
+      "Tomislav Šebrek",
+      "Jan Tomljanović",
+      "Josip Krapac",
+      "Mile Šikić"
+    ],
+    "published": "2019-04-23T14:25:42Z",
+    "updated": "2019-04-23T14:25:42Z",
+    "categories": [
+      "cs.LG",
+      "q-bio.GN",
+      "stat.ML"
+    ],
+    "abstract": "In this paper, we propose a semi-supervised deep learning method for detecting the specific types of reads that impede the de novo genome assembly process. Instead of dealing directly with sequenced reads, we analyze their coverage graphs converted to 1D-signals. We noticed that specific signal patterns occur in each relevant class of reads. Semi-supervised approach is chosen because manually labelling the data is a very slow and tedious process, so our goal was to facilitate the assembly process with as little labeled data as possible. We tested two models to learn patterns in the coverage graphs: M1+M2 and semi-GAN. We evaluated the performance of each model based on a manually labeled dataset that comprises various reads from multiple reference genomes with respect to the number of labeled examples that were used during the training process. In addition, we embedded our detection in the assembly process which improved the quality of assemblies.",
+    "abs_url": "http://arxiv.org/abs/1904.10353v1",
+    "pdf_url": "https://arxiv.org/pdf/1904.10353v1",
+    "pdf_path": "pdfs/1904.10353v1.pdf",
+    "num_pages": 8,
+    "num_words": 2532
+  },
+  {
+    "doc_id": 98,
+    "id": "1908.02548v1",
+    "title": "Automated Corrosion Detection Using Crowd Sourced Training for Deep Learning",
+    "authors": [
+      "W. T. Nash",
+      "C. J. Powell",
+      "T. Drummond",
+      "N. Birbilis"
+    ],
+    "published": "2019-08-04T00:44:15Z",
+    "updated": "2019-08-04T00:44:15Z",
+    "categories": [
+      "cs.HC",
+      "eess.IV"
+    ],
+    "abstract": "The automated detection of corrosion from images (i.e., photographs) or video (i.e., drone footage) presents significant advantages in terms of corrosion monitoring. Such advantages include access to remote locations, mitigation of risk to inspectors, cost savings and monitoring speed. The automated detection of corrosion requires deep learning to approach human level artificial intelligence (A.I.). The training of a deep learning model requires intensive image labelling, and in order to generate a large database of labelled images, crowd sourced labelling via a dedicated website was sought. The website (corrosiondetector.com) permits any user to label images, with such labelling then contributing to the training of a cloud based A.I. model - with such a cloud-based model then capable of assessing any fresh (or uploaded) image for the presence of corrosion. In other words, the website includes both the crowd sourced training process, but also the end use of the evolving model. Herein, the results and findings from the website (corrosiondetector.com) over the period of approximately one month, are reported.",
+    "abs_url": "http://arxiv.org/abs/1908.02548v1",
+    "pdf_url": "https://arxiv.org/pdf/1908.02548v1",
+    "pdf_path": "pdfs/1908.02548v1.pdf",
+    "num_pages": 13,
+    "num_words": 4365
+  },
+  {
+    "doc_id": 99,
+    "id": "2006.12878v2",
+    "title": "Direct Feedback Alignment Scales to Modern Deep Learning Tasks and Architectures",
+    "authors": [
+      "Julien Launay",
+      "Iacopo Poli",
+      "François Boniface",
+      "Florent Krzakala"
+    ],
+    "published": "2020-06-23T10:17:49Z",
+    "updated": "2020-12-11T14:31:35Z",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "abstract": "Despite being the workhorse of deep learning, the backpropagation algorithm is no panacea. It enforces sequential layer updates, thus preventing efficient parallelization of the training process. Furthermore, its biological plausibility is being challenged. Alternative schemes have been devised; yet, under the constraint of synaptic asymmetry, none have scaled to modern deep learning tasks and architectures. Here, we challenge this perspective, and study the applicability of Direct Feedback Alignment to neural view synthesis, recommender systems, geometric learning, and natural language processing. In contrast with previous studies limited to computer vision tasks, our findings show that it successfully trains a large range of state-of-the-art deep learning architectures, with performance close to fine-tuned backpropagation. At variance with common beliefs, our work supports that challenging tasks can be tackled in the absence of weight transport.",
+    "abs_url": "http://arxiv.org/abs/2006.12878v2",
+    "pdf_url": "https://arxiv.org/pdf/2006.12878v2",
+    "pdf_path": "pdfs/2006.12878v2.pdf",
+    "num_pages": 23,
+    "num_words": 10710
+  },
+  {
+    "doc_id": 100,
+    "id": "2309.08500v1",
+    "title": "Deep-learning-powered data analysis in plankton ecology",
+    "authors": [
+      "Harshith Bachimanchi",
+      "Matthew I. M. Pinder",
+      "Chloé Robert",
+      "Pierre De Wit",
+      "Jonathan Havenhand",
+      "Alexandra Kinnby",
+      "Daniel Midtvedt",
+      "Erik Selander",
+      "Giovanni Volpe"
+    ],
+    "published": "2023-09-15T16:04:11Z",
+    "updated": "2023-09-15T16:04:11Z",
+    "categories": [
+      "physics.bio-ph",
+      "cond-mat.soft",
+      "cs.LG",
+      "q-bio.QM"
+    ],
+    "abstract": "The implementation of deep learning algorithms has brought new perspectives to plankton ecology. Emerging as an alternative approach to established methods, deep learning offers objective schemes to investigate plankton organisms in diverse environments. We provide an overview of deep-learning-based methods including detection and classification of phyto- and zooplankton images, foraging and swimming behaviour analysis, and finally ecological modelling. Deep learning has the potential to speed up the analysis and reduce the human experimental bias, thus enabling data acquisition at relevant temporal and spatial scales with improved reproducibility. We also discuss shortcomings and show how deep learning architectures have evolved to mitigate imprecise readouts. Finally, we suggest opportunities where deep learning is particularly likely to catalyze plankton research. The examples are accompanied by detailed tutorials and code samples that allow readers to apply the methods described in this review to their own data.",
+    "abs_url": "http://arxiv.org/abs/2309.08500v1",
+    "pdf_url": "https://arxiv.org/pdf/2309.08500v1",
+    "pdf_path": "pdfs/2309.08500v1.pdf",
+    "num_pages": 17,
+    "num_words": 11993
+  }
+]

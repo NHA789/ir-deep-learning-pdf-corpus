@@ -1,0 +1,17 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Test run output (recreated by Part 3 of the notebook)
+pdfs_test/
+data/test.json
+
+# Downloaded PDFs (not shared: run the notebook to download them from arXiv)
+pdfs/
